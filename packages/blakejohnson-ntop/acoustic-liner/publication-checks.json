@@ -1,0 +1,16 @@
+{
+  "package": "acoustic-liner",
+  "source": "Acoustic Liner.ntop",
+  "sourceSha256": "15314ef03f84a784c34033b7734614321f3010ad3fdf1d249d10e883676f8a8a",
+  "published": "acoustic-liner.ntop",
+  "publishedSha256": "15314ef03f84a784c34033b7734614321f3010ad3fdf1d249d10e883676f8a8a",
+  "publishedBytes": 419098,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

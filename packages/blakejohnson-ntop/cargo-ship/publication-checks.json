@@ -1,0 +1,16 @@
+{
+  "package": "cargo-ship",
+  "source": "Cargo Ship.ntop",
+  "sourceSha256": "7c7d307a40e7fab3c54574031e626d8cb2ccc7154cc4c9c3c1dbe3971a8142d8",
+  "published": "cargo-ship.ntop",
+  "publishedSha256": "7c7d307a40e7fab3c54574031e626d8cb2ccc7154cc4c9c3c1dbe3971a8142d8",
+  "publishedBytes": 944520,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

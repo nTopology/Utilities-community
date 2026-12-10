@@ -1,0 +1,16 @@
+{
+  "package": "bolted-joint",
+  "source": "Bolted Joint.ntop",
+  "sourceSha256": "9b5aeca5467501fe9522025d0c8447d6b2d72140cd71d683c7bf009df7fc44d0",
+  "published": "bolted-joint.ntop",
+  "publishedSha256": "9b5aeca5467501fe9522025d0c8447d6b2d72140cd71d683c7bf009df7fc44d0",
+  "publishedBytes": 376986,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

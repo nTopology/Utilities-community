@@ -1,0 +1,17 @@
+{
+  "package": "optimized-bracket",
+  "source": "Optimized Bracket.ntop",
+  "sourceSha256": "2aae092e1bef1599bfdc91c2aab9f1ca030993aff90c50e7f55c1762a08e4976",
+  "published": "optimized-bracket.ntop",
+  "publishedSha256": "83b466e09a71a80d6e37bff40de804dc41fa292ae1c0a4a727bf96f661c757b5",
+  "publishedBytes": 547367,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "surface mesh block set to Manual Run Mode and cached mesh/FE/optimization results dropped in nTop 6.5.3 (32 MB to 0.6 MB)",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

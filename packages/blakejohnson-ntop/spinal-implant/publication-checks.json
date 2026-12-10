@@ -1,0 +1,16 @@
+{
+  "package": "spinal-implant",
+  "source": "Spinal Implant.ntop",
+  "sourceSha256": "a3fea6173f674030b16c3c0b71e742efabe3025cc979abcc575914f16065fede",
+  "published": "spinal-implant.ntop",
+  "publishedSha256": "a3fea6173f674030b16c3c0b71e742efabe3025cc979abcc575914f16065fede",
+  "publishedBytes": 292352,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

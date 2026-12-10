@@ -1,0 +1,17 @@
+{
+  "package": "wing-shell-analysis",
+  "source": "Wing Shell Analysis.ntop",
+  "sourceSha256": "8a819181a27051051b49013c4c0739696779747eab3f0e2ba5a459547c5f06a2",
+  "published": "wing-shell-analysis.ntop",
+  "publishedSha256": "eec727f57f154cc384d2394b00d89d5ec61d8437b41976caff9dd7cd802c3cc3",
+  "publishedBytes": 5671138,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "skin mesh block set to Manual Run Mode and cached FE mesh/results dropped in nTop 6.5.3 (23 MB to 5.7 MB)",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

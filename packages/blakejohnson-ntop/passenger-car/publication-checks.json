@@ -1,0 +1,16 @@
+{
+  "package": "passenger-car",
+  "source": "Passenger Car.ntop",
+  "sourceSha256": "7429f17d31d00f891aea3dda4aa944a330ae27640421bf75abfc308ffe796193",
+  "published": "passenger-car.ntop",
+  "publishedSha256": "7429f17d31d00f891aea3dda4aa944a330ae27640421bf75abfc308ffe796193",
+  "publishedBytes": 380108,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

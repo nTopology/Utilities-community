@@ -1,0 +1,25 @@
+{
+  "id": "pcb-heat-sink-additive",
+  "type": "Bundle",
+  "title": "PCB Heat Sink (Additive)",
+  "summary": "A printed AlSi10Mg pin-fin heat sink for a fan-cooled circuit board, with the fan duct printed as part of the same piece.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Thermal",
+  "application": "Electronics Cooling",
+  "complexity": "Advanced",
+  "tags": [
+    "heat-sink",
+    "pin-fin",
+    "pcb",
+    "thermal-fea",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "pcb-heat-sink-additive.ntop"
+}

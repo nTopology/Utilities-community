@@ -1,0 +1,16 @@
+{
+  "package": "watering-can",
+  "source": "Watering Can.ntop",
+  "sourceSha256": "3bce937e626005417ee0b2da003707d3fde2faea0eefa378786f44ebd89a096b",
+  "published": "watering-can.ntop",
+  "publishedSha256": "3bce937e626005417ee0b2da003707d3fde2faea0eefa378786f44ebd89a096b",
+  "publishedBytes": 333382,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

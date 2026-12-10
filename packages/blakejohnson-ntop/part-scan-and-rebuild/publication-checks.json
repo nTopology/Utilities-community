@@ -1,0 +1,18 @@
+{
+  "package": "part-scan-and-rebuild",
+  "source": "Part Scan and Rebuild.ntop",
+  "sourceSha256": "82c470b75d2d0fe0b582f5775fc32629434f3a6f55a43b46808e3253735b5717",
+  "published": "part-scan-and-rebuild.ntop",
+  "publishedSha256": "f7a1118d866038d25fa6943e880c2a31cabfce9af9091360888fb740b3e37927",
+  "publishedBytes": 7622975,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "Run Command and Import Part blocks set to Manual Run Mode and cached CAD data dropped in nTop 6.5.3",
+    "local file and folder paths replaced with bundled file names",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

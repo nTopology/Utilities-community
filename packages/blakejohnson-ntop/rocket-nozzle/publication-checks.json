@@ -1,0 +1,16 @@
+{
+  "package": "rocket-nozzle",
+  "source": "Rocket Nozzle.ntop",
+  "sourceSha256": "252874a766dcfa363922859ae924cc7bb392e7a0fd054e44f3156c8d6ebdf1d9",
+  "published": "rocket-nozzle.ntop",
+  "publishedSha256": "252874a766dcfa363922859ae924cc7bb392e7a0fd054e44f3156c8d6ebdf1d9",
+  "publishedBytes": 458027,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

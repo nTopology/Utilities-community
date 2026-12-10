@@ -1,0 +1,25 @@
+{
+  "id": "cg-marker",
+  "type": "Block",
+  "title": "CG Marker",
+  "summary": "A center-of-gravity marker body placed at a frame, aligned with the frame's axes.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Mass Properties",
+  "complexity": "Beginner",
+  "tags": [
+    "custom-block",
+    "center-of-gravity",
+    "marker",
+    "visualization",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "cg-marker.ntop"
+}

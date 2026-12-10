@@ -1,0 +1,17 @@
+{
+  "package": "latticed-brake-pedal",
+  "source": "Latticed Brake Pedal.ntop",
+  "sourceSha256": "41a668c7a1d95d9c4ebf59e952d1027dd161dde634271c3094453be11bc3ef64",
+  "published": "latticed-brake-pedal.ntop",
+  "publishedSha256": "b555dc0846012b5be6a8fd9f874a12dd2551d76c340f6090ef23c30c0574c474",
+  "publishedBytes": 589865,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "surface mesh block set to Manual Run Mode and cached mesh/FE/results dropped in nTop 6.5.3 (34 MB to 0.6 MB)",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

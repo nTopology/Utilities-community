@@ -1,0 +1,19 @@
+{
+  "package": "pcb-heat-sink-machined",
+  "source": "PCB Heat Sink (Machined).ntop",
+  "sourceSha256": "e4b0521660cd9a2956cb70564d4e8d775c6a9b90811107997c9923e96b6fb0e0",
+  "published": "pcb-heat-sink-machined.ntop",
+  "publishedSha256": "344c807a3a5ba64cf062e668330b5045bd05acfa3a902760ee728c9de92b70a6",
+  "publishedBytes": 1031930,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "mesh, Run Command and Import Part blocks set to Manual Run Mode and cached data dropped in nTop 6.5.3 (279 MB to 1.0 MB)",
+    "local file and folder paths replaced with bundled file names",
+    "notebook title set to PCB Heat Sink (Machined)",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

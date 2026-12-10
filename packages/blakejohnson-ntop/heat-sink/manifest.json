@@ -1,0 +1,25 @@
+{
+  "id": "heat-sink",
+  "type": "Notebook",
+  "title": "Heat Sink",
+  "summary": "A parametric aluminum heat sink for a CPU package.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Thermal",
+  "application": "Electronics Cooling",
+  "complexity": "Beginner",
+  "tags": [
+    "heat-sink",
+    "fins",
+    "electronics",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "heat-sink.ntop"
+}

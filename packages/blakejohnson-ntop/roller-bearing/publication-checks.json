@@ -1,0 +1,16 @@
+{
+  "package": "roller-bearing",
+  "source": "Roller Bearing.ntop",
+  "sourceSha256": "e78230ad1dbcfcd46710fe451a9c292939b102c381fb183dee5a9c563a687245",
+  "published": "roller-bearing.ntop",
+  "publishedSha256": "e78230ad1dbcfcd46710fe451a9c292939b102c381fb183dee5a9c563a687245",
+  "publishedBytes": 337244,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

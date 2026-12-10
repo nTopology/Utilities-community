@@ -1,0 +1,25 @@
+{
+  "id": "pelton-wheel",
+  "type": "Notebook",
+  "title": "Pelton Wheel",
+  "summary": "A single-jet Pelton wheel sized from head and flow, with closed-form hydraulics and twin-cup buckets.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Turbomachinery",
+  "complexity": "Intermediate",
+  "tags": [
+    "pelton",
+    "hydro",
+    "turbine",
+    "hand-calc",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "pelton-wheel.ntop"
+}

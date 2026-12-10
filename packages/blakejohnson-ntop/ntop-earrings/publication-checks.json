@@ -1,0 +1,16 @@
+{
+  "package": "ntop-earrings",
+  "source": "nTop Earrings.ntop",
+  "sourceSha256": "1ab88464c8fbd556c98fdc804e78368e3bd1ce01633feb64691dcf6f0477b6b4",
+  "published": "ntop-earrings.ntop",
+  "publishedSha256": "1ab88464c8fbd556c98fdc804e78368e3bd1ce01633feb64691dcf6f0477b6b4",
+  "publishedBytes": 268183,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

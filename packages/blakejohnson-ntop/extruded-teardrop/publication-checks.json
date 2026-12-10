@@ -1,0 +1,16 @@
+{
+  "package": "extruded-teardrop",
+  "source": "Extruded Teardrop.ntop",
+  "sourceSha256": "71f7b996dd1404c892c15bc684cdf9fce9ebb73f9cf937c691c7a0b5137fc281",
+  "published": "extruded-teardrop.ntop",
+  "publishedSha256": "71f7b996dd1404c892c15bc684cdf9fce9ebb73f9cf937c691c7a0b5137fc281",
+  "publishedBytes": 66698,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

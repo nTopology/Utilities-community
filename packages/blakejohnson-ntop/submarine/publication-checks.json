@@ -1,0 +1,16 @@
+{
+  "package": "submarine",
+  "source": "Submarine.ntop",
+  "sourceSha256": "3b4b6c36ebd637b999af99d19a5ad200c221ba18c8d11e76fc6fd11cbdcb2645",
+  "published": "submarine.ntop",
+  "publishedSha256": "3b4b6c36ebd637b999af99d19a5ad200c221ba18c8d11e76fc6fd11cbdcb2645",
+  "publishedBytes": 504370,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

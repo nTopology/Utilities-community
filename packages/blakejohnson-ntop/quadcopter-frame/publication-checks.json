@@ -1,0 +1,16 @@
+{
+  "package": "quadcopter-frame",
+  "source": "Quadcopter Frame.ntop",
+  "sourceSha256": "0eab762fb130f29756d7c2e9390cda27c5b2bf3d4048fbfe471e88071e6e37eb",
+  "published": "quadcopter-frame.ntop",
+  "publishedSha256": "0eab762fb130f29756d7c2e9390cda27c5b2bf3d4048fbfe471e88071e6e37eb",
+  "publishedBytes": 204900,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

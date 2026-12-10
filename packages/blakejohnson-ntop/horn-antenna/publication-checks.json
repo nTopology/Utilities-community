@@ -1,0 +1,16 @@
+{
+  "package": "horn-antenna",
+  "source": "Horn Antenna.ntop",
+  "sourceSha256": "8eb5961a791692e94f6d4b317d5785c014120c53cedd529c1701ec421046720c",
+  "published": "horn-antenna.ntop",
+  "publishedSha256": "8eb5961a791692e94f6d4b317d5785c014120c53cedd529c1701ec421046720c",
+  "publishedBytes": 5717017,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

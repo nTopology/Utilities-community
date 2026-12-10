@@ -1,0 +1,25 @@
+{
+  "id": "f1-front-wing",
+  "type": "Notebook",
+  "title": "F1 Front Wing",
+  "summary": "A three-element Formula 1 front wing with endplates, curled footplates, a conic nose and mounting pylons, built to the 2026 front-wing reference frame.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Motorsport",
+  "complexity": "Advanced",
+  "tags": [
+    "motorsport",
+    "front-wing",
+    "aerodynamics",
+    "sweep",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "f1-front-wing.ntop"
+}

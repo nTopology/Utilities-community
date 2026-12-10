@@ -1,0 +1,16 @@
+{
+  "package": "mirror-field-symmetrically",
+  "source": "Mirror Field Symmetrically.ntop",
+  "sourceSha256": "3a3e1824633a9138aea4db39bcd0f010472c8c3ed320f948133caba0f461352f",
+  "published": "mirror-field-symmetrically.ntop",
+  "publishedSha256": "3a3e1824633a9138aea4db39bcd0f010472c8c3ed320f948133caba0f461352f",
+  "publishedBytes": 33043,
+  "savedInNtop": "5.54.2",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "pcb-heat-sink-machined",
+  "type": "Bundle",
+  "title": "PCB Heat Sink (Machined)",
+  "summary": "An automatically-designed 6061 plate-fin heat sink for a fan-cooled circuit board, with a bent-sheet bracket that holds the fans.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Thermal",
+  "application": "Electronics Cooling",
+  "complexity": "Advanced",
+  "tags": [
+    "heat-sink",
+    "plate-fin",
+    "pcb",
+    "thermal-fea",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "pcb-heat-sink-machined.ntop"
+}

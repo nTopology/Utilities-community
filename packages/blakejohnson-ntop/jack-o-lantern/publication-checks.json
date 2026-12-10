@@ -1,0 +1,16 @@
+{
+  "package": "jack-o-lantern",
+  "source": "Jack-O-Lantern.ntop",
+  "sourceSha256": "1a4f005629de937b88b46880b42ad37a8fec49449b315d2a26cbe6f1e92049af",
+  "published": "jack-o-lantern.ntop",
+  "publishedSha256": "1a4f005629de937b88b46880b42ad37a8fec49449b315d2a26cbe6f1e92049af",
+  "publishedBytes": 322403,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

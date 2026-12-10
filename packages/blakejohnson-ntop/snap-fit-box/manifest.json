@@ -1,0 +1,25 @@
+{
+  "id": "snap-fit-box",
+  "type": "Notebook",
+  "title": "Snap-Fit Box",
+  "summary": "A two-part box and lid with a locating lip and two snap-fit cantilevers.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Enclosures",
+  "complexity": "Intermediate",
+  "tags": [
+    "snap-fit",
+    "enclosure",
+    "box",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "snap-fit-box.ntop"
+}
