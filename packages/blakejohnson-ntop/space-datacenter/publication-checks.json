@@ -1,0 +1,16 @@
+{
+  "package": "space-datacenter",
+  "source": "Space Datacenter.ntop",
+  "sourceSha256": "e2c52b1ed55d9156f699c26f07d3459e709e139464bd7cd5566b651697074317",
+  "published": "space-datacenter.ntop",
+  "publishedSha256": "e2c52b1ed55d9156f699c26f07d3459e709e139464bd7cd5566b651697074317",
+  "publishedBytes": 351368,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

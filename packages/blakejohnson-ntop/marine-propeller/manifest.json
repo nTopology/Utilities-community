@@ -1,0 +1,25 @@
+{
+  "id": "marine-propeller",
+  "type": "Notebook",
+  "title": "Marine Propeller",
+  "summary": "A toroidal marine propeller and its nose fairing, built entirely from parameters.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Marine",
+  "complexity": "Advanced",
+  "tags": [
+    "propeller",
+    "toroidal",
+    "marine",
+    "naca",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "marine-propeller.ntop"
+}

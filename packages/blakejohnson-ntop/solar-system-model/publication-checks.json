@@ -1,0 +1,16 @@
+{
+  "package": "solar-system-model",
+  "source": "Solar System Model.ntop",
+  "sourceSha256": "d23d07f5e17d6e5ae5fd9c01f9978d25b8fb45c6af4fdcf034a4b60c97a9e9ee",
+  "published": "solar-system-model.ntop",
+  "publishedSha256": "d23d07f5e17d6e5ae5fd9c01f9978d25b8fb45c6af4fdcf034a4b60c97a9e9ee",
+  "publishedBytes": 436545,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

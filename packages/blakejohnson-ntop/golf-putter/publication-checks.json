@@ -1,0 +1,16 @@
+{
+  "package": "golf-putter",
+  "source": "Golf Putter.ntop",
+  "sourceSha256": "1e76ccd08f440a6b2edc287d0c574c672141cb031b5b5eca13ee7c1788a170b6",
+  "published": "golf-putter.ntop",
+  "publishedSha256": "1e76ccd08f440a6b2edc287d0c574c672141cb031b5b5eca13ee7c1788a170b6",
+  "publishedBytes": 288579,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

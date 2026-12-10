@@ -1,0 +1,25 @@
+{
+  "id": "helmholtz-coil",
+  "type": "Notebook",
+  "title": "Helmholtz Coil",
+  "summary": "A Helmholtz coil pair with its magnetic field computed everywhere in closed form.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Electromagnetics",
+  "complexity": "Intermediate",
+  "tags": [
+    "magnetics",
+    "coil",
+    "field-math",
+    "physics",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "helmholtz-coil.ntop"
+}

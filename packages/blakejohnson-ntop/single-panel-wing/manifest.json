@@ -1,0 +1,25 @@
+{
+  "id": "single-panel-wing",
+  "type": "Notebook",
+  "title": "Single Panel Wing",
+  "summary": "Outer mold line of a Group 3 fixed-wing UAS wing: one tapered, swept, twisted panel per side with a blended, round-tipped winglet.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Aerodynamics",
+  "complexity": "Intermediate",
+  "tags": [
+    "wing",
+    "winglet",
+    "uas",
+    "naca",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "single-panel-wing.ntop"
+}

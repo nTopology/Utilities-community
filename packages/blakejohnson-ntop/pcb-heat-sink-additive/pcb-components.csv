@@ -1,0 +1,7 @@
+Name,X (mm),Y (mm),Length (mm),Width (mm),Height (mm),Power (W),Max Case Temp (C)
+PCB,0,0,120,90,1.6,0,130
+Processor,-25,-15,27,27,2.4,35,90
+Power Module,32,-22,22,16,6.0,12,105
+Memory A,-30,25,14,10,1.2,4,85
+Memory B,-10,25,14,10,1.2,4,85
+Interface Chip,28,22,10,10,1.0,3,105

@@ -1,0 +1,16 @@
+{
+  "package": "heat-sink",
+  "source": "Heat Sink.ntop",
+  "sourceSha256": "0faf2e8cae04ce0605981f73f5b8621a1aef46c9fec97a9a218050036274fc96",
+  "published": "heat-sink.ntop",
+  "publishedSha256": "0faf2e8cae04ce0605981f73f5b8621a1aef46c9fec97a9a218050036274fc96",
+  "publishedBytes": 154738,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

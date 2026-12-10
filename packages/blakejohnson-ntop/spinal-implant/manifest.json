@@ -1,0 +1,25 @@
+{
+  "id": "spinal-implant",
+  "type": "Notebook",
+  "title": "Spinal Implant",
+  "summary": "A porous lumbar interbody cage: a lordotic wedge with toothed endplate faces, a solid perimeter, a graft window, and a sheet-gyroid core.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Medical",
+  "application": "Implants",
+  "complexity": "Intermediate",
+  "tags": [
+    "medical",
+    "implant",
+    "gyroid",
+    "lattice",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "spinal-implant.ntop"
+}

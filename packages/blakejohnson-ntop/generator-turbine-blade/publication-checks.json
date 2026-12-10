@@ -1,0 +1,16 @@
+{
+  "package": "generator-turbine-blade",
+  "source": "Generator Turbine Blade.ntop",
+  "sourceSha256": "ef4617f755305b0e70d0dc991af4ccfa76dcbbc1890a9f13fcefdb7dad5a542d",
+  "published": "generator-turbine-blade.ntop",
+  "publishedSha256": "ef4617f755305b0e70d0dc991af4ccfa76dcbbc1890a9f13fcefdb7dad5a542d",
+  "publishedBytes": 1721666,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

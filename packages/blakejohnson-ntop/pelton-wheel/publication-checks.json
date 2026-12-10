@@ -1,0 +1,16 @@
+{
+  "package": "pelton-wheel",
+  "source": "Pelton Wheel.ntop",
+  "sourceSha256": "cf2ae25ca55ee9b72ec2b34f17834e54004183eb06d4b3868a843b53abd20007",
+  "published": "pelton-wheel.ntop",
+  "publishedSha256": "cf2ae25ca55ee9b72ec2b34f17834e54004183eb06d4b3868a843b53abd20007",
+  "publishedBytes": 262838,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

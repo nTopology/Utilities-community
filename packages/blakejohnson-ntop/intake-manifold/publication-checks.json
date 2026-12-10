@@ -1,0 +1,16 @@
+{
+  "package": "intake-manifold",
+  "source": "Intake Manifold.ntop",
+  "sourceSha256": "d9fc533eab40bf37c21667d448c538f394e8034241750dfc450f8a0677781969",
+  "published": "intake-manifold.ntop",
+  "publishedSha256": "d9fc533eab40bf37c21667d448c538f394e8034241750dfc450f8a0677781969",
+  "publishedBytes": 585445,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

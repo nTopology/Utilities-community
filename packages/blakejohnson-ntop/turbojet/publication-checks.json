@@ -1,0 +1,16 @@
+{
+  "package": "turbojet",
+  "source": "Turbojet.ntop",
+  "sourceSha256": "4762b83c118f943ff34e452a6b81b9219e5c898c7b5fb8f0f4918e844000d840",
+  "published": "turbojet.ntop",
+  "publishedSha256": "4762b83c118f943ff34e452a6b81b9219e5c898c7b5fb8f0f4918e844000d840",
+  "publishedBytes": 2498807,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "transport-aircraft",
+  "source": "Transport Aircraft.ntop",
+  "sourceSha256": "6646c9afd6125ae34fa979c8fd4a8112033f95d9e982f6c09374a5007fd4b7ce",
+  "published": "transport-aircraft.ntop",
+  "publishedSha256": "6646c9afd6125ae34fa979c8fd4a8112033f95d9e982f6c09374a5007fd4b7ce",
+  "publishedBytes": 2427551,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

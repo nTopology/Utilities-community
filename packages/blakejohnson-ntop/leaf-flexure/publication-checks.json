@@ -1,0 +1,16 @@
+{
+  "package": "leaf-flexure",
+  "source": "Leaf Flexure.ntop",
+  "sourceSha256": "aa0b1183f6fc6f0bf07fe73429dcf7ec95d06d82e6bda3cbcdb437f3739e80b5",
+  "published": "leaf-flexure.ntop",
+  "publishedSha256": "aa0b1183f6fc6f0bf07fe73429dcf7ec95d06d82e6bda3cbcdb437f3739e80b5",
+  "publishedBytes": 145762,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

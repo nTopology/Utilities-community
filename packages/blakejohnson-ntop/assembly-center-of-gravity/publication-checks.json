@@ -1,0 +1,16 @@
+{
+  "package": "assembly-center-of-gravity",
+  "source": "Assembly Center of Gravity.ntop",
+  "sourceSha256": "9974c2eb4cac629074a39bac0689e8ed171aa1f6bb12eb154635ac860a2abc20",
+  "published": "assembly-center-of-gravity.ntop",
+  "publishedSha256": "31415a13c4d2f8da292593ae0eab1553255bf912ebcfd7a36a8316c243767b29",
+  "publishedBytes": 17360,
+  "savedInNtop": "6.3.3",
+  "changes": [
+    "notebook description added"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

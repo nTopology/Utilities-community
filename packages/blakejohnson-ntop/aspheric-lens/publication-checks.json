@@ -1,0 +1,16 @@
+{
+  "package": "aspheric-lens",
+  "source": "Aspheric Lens.ntop",
+  "sourceSha256": "d16c2c2a4f1b75b4e1f9df6e6ddc520bcf9b20dd3978a7eb73d7c1bf9505e30f",
+  "published": "aspheric-lens.ntop",
+  "publishedSha256": "d16c2c2a4f1b75b4e1f9df6e6ddc520bcf9b20dd3978a7eb73d7c1bf9505e30f",
+  "publishedBytes": 139454,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

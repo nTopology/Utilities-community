@@ -1,0 +1,16 @@
+{
+  "package": "liquid-cooling-plate",
+  "source": "Liquid Cooling Plate.ntop",
+  "sourceSha256": "5a0df2d2bebd503b97cbc80ba449f0eeebe97d9f8a653f94f88b06754d8a5727",
+  "published": "liquid-cooling-plate.ntop",
+  "publishedSha256": "5a0df2d2bebd503b97cbc80ba449f0eeebe97d9f8a653f94f88b06754d8a5727",
+  "publishedBytes": 457573,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

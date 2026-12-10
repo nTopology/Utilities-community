@@ -1,0 +1,16 @@
+{
+  "package": "naca4-wing",
+  "source": "NACA4 Wing.ntop",
+  "sourceSha256": "11c4b819c1500728e9421d2207b5dcecc1f34a838972fb01ab6847a3d6e9e06b",
+  "published": "naca4-wing.ntop",
+  "publishedSha256": "11c4b819c1500728e9421d2207b5dcecc1f34a838972fb01ab6847a3d6e9e06b",
+  "publishedBytes": 484556,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "automotive-engine",
+  "type": "Notebook",
+  "title": "Automotive Engine",
+  "summary": "A parametric inline-six engine assembly at a fixed crank angle of zero degrees.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Assembly",
+  "complexity": "Advanced",
+  "tags": [
+    "engine",
+    "inline-six",
+    "automotive",
+    "assembly",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "automotive-engine.ntop"
+}

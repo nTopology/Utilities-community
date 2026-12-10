@@ -1,0 +1,25 @@
+{
+  "id": "helical-spring",
+  "type": "Notebook",
+  "title": "Helical Spring",
+  "summary": "A helical compression spring with closed-and-ground ends, built as one closed-form field, with its rate and stress.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Analysis",
+  "complexity": "Intermediate",
+  "tags": [
+    "spring",
+    "helix",
+    "field-math",
+    "hand-calc",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "helical-spring.ntop"
+}

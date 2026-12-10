@@ -1,0 +1,25 @@
+{
+  "id": "cyclone-separator",
+  "type": "Notebook",
+  "title": "Cyclone Separator",
+  "summary": "A tangential-inlet cyclone using Stairmand-style high-efficiency proportions.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Fluids",
+  "complexity": "Beginner",
+  "tags": [
+    "cyclone",
+    "separator",
+    "fluids",
+    "hand-calc",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "cyclone-separator.ntop"
+}

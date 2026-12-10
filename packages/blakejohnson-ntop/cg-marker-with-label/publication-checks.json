@@ -1,0 +1,16 @@
+{
+  "package": "cg-marker-with-label",
+  "source": "CG Marker with Label.ntop",
+  "sourceSha256": "71854c3a7386dfdc61df07da6c4ce90b45c52d5ce3dd048fc23a535dd2032c87",
+  "published": "cg-marker-with-label.ntop",
+  "publishedSha256": "71854c3a7386dfdc61df07da6c4ce90b45c52d5ce3dd048fc23a535dd2032c87",
+  "publishedBytes": 4677860,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

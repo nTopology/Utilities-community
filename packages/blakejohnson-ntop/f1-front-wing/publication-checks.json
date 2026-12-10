@@ -1,0 +1,16 @@
+{
+  "package": "f1-front-wing",
+  "source": "F1 Front Wing.ntop",
+  "sourceSha256": "95f764e73bcee5f20f754d2e6e3625f1e530650d7e0af4ac9a00c1c19b8b226c",
+  "published": "f1-front-wing.ntop",
+  "publishedSha256": "95f764e73bcee5f20f754d2e6e3625f1e530650d7e0af4ac9a00c1c19b8b226c",
+  "publishedBytes": 1782997,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "package": "inertia-tensor-components",
+  "source": "Interia Tensor Components from Implicit.ntop",
+  "sourceSha256": "2b586b80fbd4b57d094148ee0c77f5cf5ff60cc80048fe1ff5a18618e8b6b981",
+  "published": "inertia-tensor-components.ntop",
+  "publishedSha256": "6b1eb26fb80383bcd5ea76a748147d40c84c8d7d634b6acfebc75335d03cc23f",
+  "publishedBytes": 58039,
+  "savedInNtop": "5.54.2",
+  "changes": [
+    "notebook title spelling fixed (Inertia)",
+    "notebook description expanded"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

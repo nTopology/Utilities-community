@@ -1,0 +1,25 @@
+{
+  "id": "bolted-joint",
+  "type": "Notebook",
+  "title": "Bolted Joint",
+  "summary": "Fully parametric bolted joint: three plates clamped by a partially threaded hex head screw, two flat washers and a hex nut, with a bolted joint analysis driven by the same parameters.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Analysis",
+  "complexity": "Intermediate",
+  "tags": [
+    "fasteners",
+    "bolted-joint",
+    "hand-calc",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "bolted-joint.ntop"
+}

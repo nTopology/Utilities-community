@@ -1,0 +1,16 @@
+{
+  "package": "joukowski-airfoil",
+  "source": "Joukowski Airfoil.ntop",
+  "sourceSha256": "f0c04afdad7ad188ba8bcf4a4d43c3a3181d7776ce85dc9ce0a92a5a3b070e29",
+  "published": "joukowski-airfoil.ntop",
+  "publishedSha256": "f0c04afdad7ad188ba8bcf4a4d43c3a3181d7776ce85dc9ce0a92a5a3b070e29",
+  "publishedBytes": 310110,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

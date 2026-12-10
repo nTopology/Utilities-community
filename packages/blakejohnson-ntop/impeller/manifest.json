@@ -1,0 +1,25 @@
+{
+  "id": "impeller",
+  "type": "Notebook",
+  "title": "Impeller",
+  "summary": "A centrifugal impeller with twisted primary and secondary vanes on a bottom plate.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Turbomachinery",
+  "complexity": "Intermediate",
+  "tags": [
+    "impeller",
+    "turbomachinery",
+    "twist",
+    "pump",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "impeller.ntop"
+}

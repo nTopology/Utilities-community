@@ -1,0 +1,16 @@
+{
+  "package": "am-heat-exchanger",
+  "source": "AM Heat Exchanger.ntop",
+  "sourceSha256": "fa86cf12f9ae5fdca22d6a79dfda67fb2443c1c31c22ca2fe832f404a6a908ba",
+  "published": "am-heat-exchanger.ntop",
+  "publishedSha256": "fa86cf12f9ae5fdca22d6a79dfda67fb2443c1c31c22ca2fe832f404a6a908ba",
+  "publishedBytes": 321040,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

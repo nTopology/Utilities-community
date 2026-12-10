@@ -1,0 +1,25 @@
+{
+  "id": "intake-manifold",
+  "type": "Notebook",
+  "title": "Intake Manifold",
+  "summary": "An intake manifold with one inlet and a row of outlets on each side, with the matching fluid volume.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Fluids",
+  "complexity": "Intermediate",
+  "tags": [
+    "manifold",
+    "spline",
+    "fluid-volume",
+    "automotive",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "intake-manifold.ntop"
+}

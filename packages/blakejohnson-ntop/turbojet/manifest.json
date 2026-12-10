@@ -1,0 +1,25 @@
+{
+  "id": "turbojet",
+  "type": "Notebook",
+  "title": "Turbojet",
+  "summary": "A small turbojet engine for a 20 lbf class flight study: a radial compressor, an annular combustor and an axial turbine on one shaft, inside a flanged case.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Propulsion",
+  "complexity": "Advanced",
+  "tags": [
+    "turbojet",
+    "propulsion",
+    "turbomachinery",
+    "engine",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "turbojet.ntop"
+}

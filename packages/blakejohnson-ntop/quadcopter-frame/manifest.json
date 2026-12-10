@@ -1,0 +1,25 @@
+{
+  "id": "quadcopter-frame",
+  "type": "Notebook",
+  "title": "Quadcopter Frame",
+  "summary": "A flat-plate multirotor frame: a central hub, arms on a polar pattern, and a motor mount at the end of each arm.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Drones",
+  "complexity": "Beginner",
+  "tags": [
+    "drone",
+    "multirotor",
+    "frame",
+    "polar-pattern",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "quadcopter-frame.ntop"
+}

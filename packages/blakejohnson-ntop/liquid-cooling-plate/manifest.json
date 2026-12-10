@@ -1,0 +1,25 @@
+{
+  "id": "liquid-cooling-plate",
+  "type": "Notebook",
+  "title": "Liquid Cooling Plate",
+  "summary": "A liquid cooling plate with a serpentine channel full of staggered fins, two port tubes and four screw holes.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Thermal",
+  "application": "Electronics Cooling",
+  "complexity": "Intermediate",
+  "tags": [
+    "cold-plate",
+    "liquid-cooling",
+    "fins",
+    "channels",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "liquid-cooling-plate.ntop"
+}

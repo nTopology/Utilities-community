@@ -1,0 +1,25 @@
+{
+  "id": "joukowski-airfoil",
+  "type": "Notebook",
+  "title": "Joukowski Airfoil",
+  "summary": "A Joukowski airfoil built from closed-form complex math, with lift, its gradient, and ideal-flow fields.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Aerodynamics",
+  "complexity": "Intermediate",
+  "tags": [
+    "airfoil",
+    "joukowski",
+    "potential-flow",
+    "field-math",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "joukowski-airfoil.ntop"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ntop-earrings",
+  "type": "Notebook",
+  "title": "nTop Earrings",
+  "summary": "A pair of stud earrings, each a pin, a spherecube charm and a spiral backing.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Consumer Products",
+  "complexity": "Beginner",
+  "tags": [
+    "jewelry",
+    "earrings",
+    "spiral",
+    "beginner",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "ntop-earrings.ntop"
+}
