@@ -1,0 +1,3353 @@
+{
+  "units": "SI",
+  "axes": {
+    "x": "aft",
+    "y": "port",
+    "z": "up"
+  },
+  "ntopVersion": "6.5.3",
+  "notebooks": [
+    {
+      "path": "787-9-aircraft.ntop",
+      "title": "787-9 aircraft",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [
+        {
+          "name": "High lift",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 retracted, 1 deployed. Slats and flaps follow separate axes."
+        },
+        {
+          "name": "Spoilers",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 closed, 1 raised. Includes symmetric aileron travel."
+        },
+        {
+          "name": "Tail travel",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 neutral, 1 moves elevators and rudder to the study pose."
+        },
+        {
+          "name": "Gear travel",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 stowed, 1 extended with doors open. Inspect positions only."
+        }
+      ],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Fuselage",
+          "blocks": [
+            {
+              "name": "Door panels",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            },
+            {
+              "name": "Belt line",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Lower shell",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Door fittings",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Passenger windows",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Window frames",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Windshield",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Upper shell",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            },
+            {
+              "name": "Wheel wells",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            }
+          ]
+        },
+        {
+          "section": "02   Nacelles and engines",
+          "blocks": [
+            {
+              "name": "Pylons",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 3 source meshes."
+            },
+            {
+              "name": "Exhaust and heat shields",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 6 source meshes."
+            },
+            {
+              "name": "Chevron cowls",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            },
+            {
+              "name": "Fan hubs and ducts",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 3 source meshes."
+            },
+            {
+              "name": "Fan blades",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            },
+            {
+              "name": "Inlet lips",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 2 source meshes."
+            },
+            {
+              "name": "Latches and seams",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 2 source meshes."
+            },
+            {
+              "name": "Spinner stripe",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            }
+          ]
+        },
+        {
+          "section": "03   Wing structure and fairings",
+          "blocks": [
+            {
+              "name": "Fixed wing - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Fixed panels stay put as the controls move. Groups 22 source meshes."
+            },
+            {
+              "name": "Fixed wing - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Fixed panels stay put as the controls move. Groups 22 source meshes."
+            }
+          ]
+        },
+        {
+          "section": "04   High lift devices",
+          "blocks": [
+            {
+              "name": "Flaperon - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 12 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Flaperon - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -12 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Inboard flap - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 23 degrees about the local axis. Groups 8 source meshes."
+            },
+            {
+              "name": "Inboard flap - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -23 degrees about the local axis. Groups 8 source meshes."
+            },
+            {
+              "name": "Outboard flap - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 24 degrees about the local axis. Groups 9 source meshes."
+            },
+            {
+              "name": "Outboard flap - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -24 degrees about the local axis. Groups 9 source meshes."
+            },
+            {
+              "name": "Krueger panel - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 107 degrees about the local axis."
+            },
+            {
+              "name": "Krueger panel - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -107 degrees about the local axis."
+            },
+            {
+              "name": "Inboard slat - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -16 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Inboard slat - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 16 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 4 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 4 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 5 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 5 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Krueger guide - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input."
+            },
+            {
+              "name": "Krueger guide - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input."
+            }
+          ]
+        },
+        {
+          "section": "05   Roll control and spoilers",
+          "blocks": [
+            {
+              "name": "Aileron - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 12 degrees about the local axis."
+            },
+            {
+              "name": "Aileron - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 12 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 4 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 4 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            }
+          ]
+        },
+        {
+          "section": "06   Tail surfaces",
+          "blocks": [
+            {
+              "name": "Elevator - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is -16 degrees about the local axis."
+            },
+            {
+              "name": "Elevator - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is 16 degrees about the local axis."
+            },
+            {
+              "name": "Vertical fin",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Stabilizer - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Stabilizer - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Rudder",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is -24 degrees about the local axis."
+            }
+          ]
+        },
+        {
+          "section": "07   Landing gear",
+          "blocks": [
+            {
+              "name": "Nose door - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Nose tab - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Inner door - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Outer doors - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 2 source meshes."
+            },
+            {
+              "name": "Nose door - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Nose tab - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Inner door - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Outer doors - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 2 source meshes."
+            },
+            {
+              "name": "Nose wheels and strut",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            },
+            {
+              "name": "Main strut - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 3 source meshes."
+            },
+            {
+              "name": "Main truck - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            },
+            {
+              "name": "Main strut - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 3 source meshes."
+            },
+            {
+              "name": "Main truck - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "219b00d31b1dec9e12d9351fbc01d66bb96abd422d15cb6cae29a9939954e8ee"
+    },
+    {
+      "path": "airframe-structure.ntop",
+      "title": "Airframe structure",
+      "purpose": "Separate the covers to see the ribs, spars and stringers. Use the original positions for measurements.",
+      "inputs": [
+        {
+          "name": "Separation",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Try 2 m for an exploded view. Reset to 0 m to measure."
+        }
+      ],
+      "output": "Structure mesh list",
+      "sections": [
+        {
+          "section": "01   Fuselage frames",
+          "blocks": [
+            {
+              "name": "Hoops",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Pressure",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Window rings",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Longerons",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Doublers",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Splice",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            }
+          ]
+        },
+        {
+          "section": "02   Floor and centre box",
+          "blocks": [
+            {
+              "name": "Floor",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Rails",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Stanchions",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Center beams",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Carry",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Rim",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            }
+          ]
+        },
+        {
+          "section": "03   Wing covers",
+          "blocks": [
+            {
+              "name": "Upper cover",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Lower cover",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            }
+          ]
+        },
+        {
+          "section": "04   Spars and stiffeners",
+          "blocks": [
+            {
+              "name": "Spar web",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Spar caps",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Stringer foot",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Stringer web",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            }
+          ]
+        },
+        {
+          "section": "05   Ribs and tank walls",
+          "blocks": [
+            {
+              "name": "Rib web",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Rib feet",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Joint ribs",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Tank walls",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Hinge ribs",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            },
+            {
+              "name": "Nose ribs",
+              "type": "mesh",
+              "visible": true,
+              "description": "Stays at the aircraft datum during the exploded view."
+            }
+          ]
+        },
+        {
+          "section": "06   Support structure",
+          "blocks": [
+            {
+              "name": "Tip frame",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Track beam",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Engine frame",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            },
+            {
+              "name": "Gear beam",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves down by the separation distance."
+            }
+          ]
+        },
+        {
+          "section": "07   Tail",
+          "blocks": [
+            {
+              "name": "Tail rib",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            },
+            {
+              "name": "Tail spar",
+              "type": "mesh",
+              "visible": true,
+              "description": "Moves up by the separation distance."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Structure mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All 30 mesh groups at the current separation."
+            }
+          ]
+        }
+      ],
+      "sha256": "5ab436c69ee2482a77f95f274dff3763d357c8a1c40a3f84683f72d9a25e2302"
+    },
+    {
+      "path": "bodies/alternate-envelope.ntop",
+      "title": "Alternate envelope",
+      "purpose": "Compare the wing with the cruise envelope at the same X station.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "Compare the wing with the cruise envelope at the same X station."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "sha256": "03955b4c68a2c0754d02c0860fdcc3e5baa5304a807ce15de5a82403802c7fd5"
+    },
+    {
+      "path": "bodies/cockpit-glazing.ntop",
+      "title": "Cockpit glazing",
+      "purpose": "Inspect the curved glazing near the nose. Zoom in before adjusting the clearance.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "Inspect the curved glazing near the nose. Zoom in before adjusting the clearance."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "sha256": "af1d2173b4ef950dace9938b799426623487a1609615812f3c8a88865f619052"
+    },
+    {
+      "path": "bodies/cruise-envelope.ntop",
+      "title": "Cruise envelope",
+      "purpose": "Inspect the smooth baseline envelope. Try a section at the wing root near 25 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "Inspect the smooth baseline envelope. Try a section at the wing root near 25 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "sha256": "0d970fecee356b9845b0ff621daa7a2c78c4bf2cd96b8e60732c480a5812b956"
+    },
+    {
+      "path": "bodies/engine-pods.ntop",
+      "title": "Engine pods",
+      "purpose": "Inspect both nacelles at a common station. Try a cut through the intake at 22 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "Inspect both nacelles at a common station. Try a cut through the intake at 22 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "sha256": "cd7e8c27c9cdefe17fa79df536f8144a70c070391277b0b3f12b46b32aa37151"
+    },
+    {
+      "path": "bodies/primary-structure.ntop",
+      "title": "Primary structure",
+      "purpose": "Section the frame, rib and spar network at 28 m to inspect the centre wing box.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "Section the frame, rib and spar network at 28 m to inspect the centre wing box."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "sha256": "d1f5672fefb231c48ffd774d74098c3af9d69299e9c8e09e2c8d4c31cda58530"
+    },
+    {
+      "path": "examples/aircraft-fields.ntop",
+      "title": "Build the aircraft with fields",
+      "purpose": "Simplified teaching model. Change one input at a time and follow its effect on the named fields.",
+      "inputs": [
+        {
+          "name": "Body radius",
+          "defaultSI": 2.884,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Maximum half width. Try 2.8 to 3 m."
+        },
+        {
+          "name": "Tip rise",
+          "defaultSI": 2.64,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Height at the wing tip. Try 2 to 3 m."
+        },
+        {
+          "name": "Thickness ratio",
+          "defaultSI": 0.12,
+          "dimension": {},
+          "description": "Maximum wing thickness divided by chord. Try 0.10 to 0.14."
+        },
+        {
+          "name": "Pod spacing",
+          "defaultSI": 9.905,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Distance from the centreline to either engine. Try 9.6 to 10.2 m."
+        }
+      ],
+      "output": "Aircraft envelope",
+      "sections": [
+        {
+          "section": "01   Coordinates",
+          "blocks": [
+            {
+              "name": "Station",
+              "type": "real_field",
+              "visible": false,
+              "description": "Distance aft from the nose."
+            },
+            {
+              "name": "Lateral position",
+              "type": "real_field",
+              "visible": false,
+              "description": "Positive to port."
+            },
+            {
+              "name": "Height",
+              "type": "real_field",
+              "visible": false,
+              "description": "Positive upwards."
+            },
+            {
+              "name": "Distance from centreline",
+              "type": "real_field",
+              "visible": false,
+              "description": "One side defines both wings and both nacelles."
+            }
+          ]
+        },
+        {
+          "section": "02   Fuselage",
+          "blocks": [
+            {
+              "name": "Local half width",
+              "type": "real_field",
+              "visible": false,
+              "description": "The radius follows the nose, constant barrel and narrowing aft body."
+            },
+            {
+              "name": "Body centre height",
+              "type": "real_field",
+              "visible": false,
+              "description": "Raise the centre of the tail cone as its width decreases."
+            },
+            {
+              "name": "Fuselage field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Fuselage",
+              "type": "implicit",
+              "visible": true,
+              "description": "A chain of elliptical sections cut at the nose and tail stations."
+            }
+          ]
+        },
+        {
+          "section": "03   Wing",
+          "blocks": [
+            {
+              "name": "Leading edge",
+              "type": "real_field",
+              "visible": false,
+              "description": "Sweep increases near the raked tip."
+            },
+            {
+              "name": "Trailing edge",
+              "type": "real_field",
+              "visible": false,
+              "description": "The inboard trailing edge has less sweep than the outer panel."
+            },
+            {
+              "name": "Local chord",
+              "type": "real_field",
+              "visible": false,
+              "description": "Distance from leading to trailing edge along X."
+            },
+            {
+              "name": "Wing centre height",
+              "type": "real_field",
+              "visible": false,
+              "description": "Tip rise varies the last 3.06 m of each side."
+            },
+            {
+              "name": "Wing chord fraction",
+              "type": "real_field",
+              "visible": false,
+              "description": "Zero at the leading edge and one at the trailing edge."
+            },
+            {
+              "name": "Wing field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Wing",
+              "type": "implicit",
+              "visible": true,
+              "description": "A simplified thickness law with a rounded nose and finite trailing edge."
+            }
+          ]
+        },
+        {
+          "section": "04   Tail",
+          "blocks": [
+            {
+              "name": "Stabilizer chord fraction",
+              "type": "real_field",
+              "visible": false,
+              "description": "Zero at the leading edge and one at the trailing edge."
+            },
+            {
+              "name": "Stabilizer field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Stabilizer",
+              "type": "implicit",
+              "visible": true,
+              "description": "The horizontal tail rises outboard."
+            },
+            {
+              "name": "Fin leading edge",
+              "type": "real_field",
+              "visible": false,
+              "description": "The sweep changes above the dorsal fillet."
+            },
+            {
+              "name": "Fin chord fraction",
+              "type": "real_field",
+              "visible": false,
+              "description": "Zero at the leading edge and one at the trailing edge."
+            },
+            {
+              "name": "Fin field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Fin",
+              "type": "implicit",
+              "visible": true,
+              "description": "The same section law now uses lateral distance for thickness."
+            }
+          ]
+        },
+        {
+          "section": "05   Engines",
+          "blocks": [
+            {
+              "name": "Distance to engine axis",
+              "type": "real_field",
+              "visible": false,
+              "description": "Use the same axis for the intake and the core."
+            },
+            {
+              "name": "Cowl radius",
+              "type": "real_field",
+              "visible": false,
+              "description": "The largest cross section sits just aft of the lip."
+            },
+            {
+              "name": "Nacelles field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Nacelles",
+              "type": "implicit",
+              "visible": true,
+              "description": "Annular ducts around the two engine axes."
+            },
+            {
+              "name": "Cores field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Cores",
+              "type": "implicit",
+              "visible": true,
+              "description": "A revolved envelope represents each core."
+            },
+            {
+              "name": "Pylons field",
+              "type": "real_field",
+              "visible": false,
+              "description": "Negative values mark the inside. The result carries length units."
+            },
+            {
+              "name": "Pylons",
+              "type": "implicit",
+              "visible": true,
+              "description": "Simplified support volumes connect the pods and wing."
+            }
+          ]
+        },
+        {
+          "section": "06   Output",
+          "blocks": [
+            {
+              "name": "Aircraft envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "Sharp union of the seven component fields. Overlaps are intentional."
+            }
+          ]
+        }
+      ],
+      "sha256": "8112af91e2a2ec72f531ae0ff52fa2d3d362ce591d10b316712c9195908c32d9"
+    },
+    {
+      "path": "examples/wing-rib.ntop",
+      "title": "Build a wing rib",
+      "purpose": "A planar exercise based on the first perforated port rib. The projected outline and round holes simplify the installed web.",
+      "inputs": [
+        {
+          "name": "Web thickness",
+          "defaultSI": 0.011,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Thickness normal to the section. Try 8 to 14 mm."
+        },
+        {
+          "name": "Forward radius",
+          "defaultSI": 0.19,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Independent circular cut in the projected web."
+        },
+        {
+          "name": "Centre radius",
+          "defaultSI": 0.25,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Independent circular cut in the projected web."
+        },
+        {
+          "name": "Aft radius",
+          "defaultSI": 0.2,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Independent circular cut in the projected web."
+        }
+      ],
+      "output": "Perforated rib",
+      "sections": [
+        {
+          "section": "01   Section",
+          "blocks": [
+            {
+              "name": "Web outline",
+              "type": "new_profile",
+              "visible": false,
+              "description": "Projected XZ perimeter of the first perforated port rib. Expand the point list to inspect the section."
+            },
+            {
+              "name": "Solid web",
+              "type": "implicit",
+              "visible": false,
+              "description": "Extrude the profile along the span. Change Web thickness in Inputs."
+            }
+          ]
+        },
+        {
+          "section": "02   Openings",
+          "blocks": [
+            {
+              "name": "Forward opening",
+              "type": "cylinder",
+              "visible": false,
+              "description": "A through cutter normal to the projected web. Change its radius above."
+            },
+            {
+              "name": "Centre opening",
+              "type": "cylinder",
+              "visible": false,
+              "description": "A through cutter normal to the projected web. Change its radius above."
+            },
+            {
+              "name": "Aft opening",
+              "type": "cylinder",
+              "visible": false,
+              "description": "A through cutter normal to the projected web. Change its radius above."
+            }
+          ]
+        },
+        {
+          "section": "03   Result",
+          "blocks": [
+            {
+              "name": "Perforated rib",
+              "type": "implicit",
+              "visible": true,
+              "description": "Subtract all openings together. Show Solid web on its own to compare."
+            }
+          ]
+        }
+      ],
+      "sha256": "274ac32826aa394bbf303a977c6377805a0bcc091acf8a86180337114bae722b"
+    },
+    {
+      "path": "exterior/engines.ntop",
+      "title": "Nacelles and engines",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Nacelles and engines",
+          "blocks": [
+            {
+              "name": "Pylons",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 3 source meshes."
+            },
+            {
+              "name": "Exhaust and heat shields",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 6 source meshes."
+            },
+            {
+              "name": "Chevron cowls",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            },
+            {
+              "name": "Fan hubs and ducts",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 3 source meshes."
+            },
+            {
+              "name": "Fan blades",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            },
+            {
+              "name": "Inlet lips",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 2 source meshes."
+            },
+            {
+              "name": "Latches and seams",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections. Groups 2 source meshes."
+            },
+            {
+              "name": "Spinner stripe",
+              "type": "mesh",
+              "visible": true,
+              "description": "Hide the chevron cowls to inspect the fans and hot sections."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "f158da27bf55b3be7fbba926c90a5d8d16928a35592ca9f6ec8ea8f7a1b5832b"
+    },
+    {
+      "path": "exterior/fuselage.ntop",
+      "title": "Fuselage",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Fuselage",
+          "blocks": [
+            {
+              "name": "Door panels",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            },
+            {
+              "name": "Belt line",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Lower shell",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Door fittings",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Passenger windows",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Window frames",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 3 source meshes."
+            },
+            {
+              "name": "Windshield",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells. Groups 2 source meshes."
+            },
+            {
+              "name": "Upper shell",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            },
+            {
+              "name": "Wheel wells",
+              "type": "mesh",
+              "visible": true,
+              "description": "Turn off the upper shell to expose the wheel wells."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "b5f5eb1638f8fa91dcb04f3c652668bf482314289ef6b020627f6e542809f8f2"
+    },
+    {
+      "path": "exterior/landing-gear.ntop",
+      "title": "Landing gear",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [
+        {
+          "name": "Gear travel",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 stowed, 1 extended with doors open. Inspect positions only."
+        }
+      ],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Landing gear",
+          "blocks": [
+            {
+              "name": "Nose door - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Nose tab - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Inner door - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Outer doors - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 2 source meshes."
+            },
+            {
+              "name": "Nose door - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Nose tab - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Inner door - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input."
+            },
+            {
+              "name": "Outer doors - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 2 source meshes."
+            },
+            {
+              "name": "Nose wheels and strut",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            },
+            {
+              "name": "Main strut - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 3 source meshes."
+            },
+            {
+              "name": "Main truck - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            },
+            {
+              "name": "Main strut - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 3 source meshes."
+            },
+            {
+              "name": "Main truck - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Gear travel input. Groups 4 source meshes."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "d7648716146c37a6ddbc047f4ad160eefcf54dd91f696a769739f79ace119cdb"
+    },
+    {
+      "path": "exterior/tail.ntop",
+      "title": "Tail surfaces",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [
+        {
+          "name": "Tail travel",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 neutral, 1 moves elevators and rudder to the study pose."
+        }
+      ],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Tail surfaces",
+          "blocks": [
+            {
+              "name": "Elevator - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is -16 degrees about the local axis."
+            },
+            {
+              "name": "Elevator - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is 16 degrees about the local axis."
+            },
+            {
+              "name": "Vertical fin",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Stabilizer - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Stabilizer - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Isolate the elevators or rudder before changing Tail travel."
+            },
+            {
+              "name": "Rudder",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Tail travel input. Full rotation is -24 degrees about the local axis."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "0292366cb17bf4baf075edad412f62e35f6f76fbd1daed7a7b143ed21aa0391c"
+    },
+    {
+      "path": "exterior/wing-and-controls.ntop",
+      "title": "Wing and controls",
+      "purpose": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+      "inputs": [
+        {
+          "name": "High lift",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 retracted, 1 deployed. Slats and flaps follow separate axes."
+        },
+        {
+          "name": "Spoilers",
+          "defaultSI": 0,
+          "dimension": {},
+          "description": "0 closed, 1 raised. Includes symmetric aileron travel."
+        }
+      ],
+      "output": "Complete mesh list",
+      "sections": [
+        {
+          "section": "01   Wing structure and fairings",
+          "blocks": [
+            {
+              "name": "Fixed wing - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Fixed panels stay put as the controls move. Groups 22 source meshes."
+            },
+            {
+              "name": "Fixed wing - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Fixed panels stay put as the controls move. Groups 22 source meshes."
+            }
+          ]
+        },
+        {
+          "section": "02   High lift devices",
+          "blocks": [
+            {
+              "name": "Flaperon - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 12 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Flaperon - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -12 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Inboard flap - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 23 degrees about the local axis. Groups 8 source meshes."
+            },
+            {
+              "name": "Inboard flap - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -23 degrees about the local axis. Groups 8 source meshes."
+            },
+            {
+              "name": "Outboard flap - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 24 degrees about the local axis. Groups 9 source meshes."
+            },
+            {
+              "name": "Outboard flap - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -24 degrees about the local axis. Groups 9 source meshes."
+            },
+            {
+              "name": "Krueger panel - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 107 degrees about the local axis."
+            },
+            {
+              "name": "Krueger panel - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -107 degrees about the local axis."
+            },
+            {
+              "name": "Inboard slat - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -16 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Inboard slat - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 16 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 4 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 4 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 5 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is -20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Outboard slat 5 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input. Full rotation is 20 degrees about the local axis. Groups 7 source meshes."
+            },
+            {
+              "name": "Krueger guide - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input."
+            },
+            {
+              "name": "Krueger guide - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the High lift input."
+            }
+          ]
+        },
+        {
+          "section": "03   Roll control and spoilers",
+          "blocks": [
+            {
+              "name": "Aileron - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 12 degrees about the local axis."
+            },
+            {
+              "name": "Aileron - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 12 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -36 degrees about the local axis."
+            },
+            {
+              "name": "Inboard spoiler 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 36 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 1 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 1 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 2 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 2 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 3 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 3 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 4 - port",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is -39 degrees about the local axis."
+            },
+            {
+              "name": "Outboard spoiler 4 - starboard",
+              "type": "mesh",
+              "visible": true,
+              "description": "Travel follows the Spoilers input. Full rotation is 39 degrees about the local axis."
+            }
+          ]
+        },
+        {
+          "section": "Output",
+          "blocks": [
+            {
+              "name": "Complete mesh list",
+              "type": "list<mesh>",
+              "visible": false,
+              "description": "All groups in notebook order. Keep this list hidden when viewing individual colors."
+            }
+          ]
+        }
+      ],
+      "sha256": "26a16d3110f91ff3b1915ac92befa448378dfd487829e78c1aeb88603bec0486"
+    },
+    {
+      "path": "systems/actuation.ntop",
+      "title": "Actuation",
+      "purpose": "1,563 items. Follow the clevises from an actuator barrel to the moving surface. Try an aft limit of 33.61 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "1,563 items. Follow the clevises from an actuator barrel to the moving surface. Try an aft limit of 33.61 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 1563,
+      "suggestedAftLimit_m": 33.61,
+      "sha256": "9f208dd82f76532bc43772762aaff8491fcd91a6e0b206537613d73555ffbb94"
+    },
+    {
+      "path": "systems/air-conditioning.ntop",
+      "title": "Air conditioning",
+      "purpose": "290 items. Trace the air takeoffs and compare the clamp and hanger spacing. Try an aft limit of 28.09 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "290 items. Trace the air takeoffs and compare the clamp and hanger spacing. Try an aft limit of 28.09 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 290,
+      "suggestedAftLimit_m": 28.09,
+      "sha256": "ccc7a8a6bc7e334bc77c9922824af43502164d408cc304555ccbe993fa8ff460"
+    },
+    {
+      "path": "systems/avionics.ntop",
+      "title": "Avionics",
+      "purpose": "3,174 items. Find the replaceable modules and their faceplates in the equipment bays. Try an aft limit of 31.28 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "3,174 items. Find the replaceable modules and their faceplates in the equipment bays. Try an aft limit of 31.28 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 3174,
+      "suggestedAftLimit_m": 31.28,
+      "sha256": "1b5a499061ad119dd88c11c21dd327abf353fbae439e7bcce6acf1e8dd0219ad"
+    },
+    {
+      "path": "systems/cabin-services.ntop",
+      "title": "Cabin services",
+      "purpose": "1,482 items. Look for the repeated lights, lenses and air nozzles above the cabin. Try an aft limit of 27.93 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "1,482 items. Look for the repeated lights, lenses and air nozzles above the cabin. Try an aft limit of 27.93 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 1482,
+      "suggestedAftLimit_m": 27.93,
+      "sha256": "ee288ecf6ab73cd8a8cf8e1446ef4f845e9a91e33d44de20ecba41fa853eb562"
+    },
+    {
+      "path": "systems/cockpit.ntop",
+      "title": "Cockpit",
+      "purpose": "125 items. Zoom into the display housings, bezel buttons and selectors near the nose. Try an aft limit of 2.33 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "125 items. Zoom into the display housings, bezel buttons and selectors near the nose. Try an aft limit of 2.33 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 125,
+      "suggestedAftLimit_m": 2.33,
+      "sha256": "26e46435e66080c9b68fb335d75993b6bce130a175ebdbad45f32578602313b1"
+    },
+    {
+      "path": "systems/door-drives.ntop",
+      "title": "Door drives",
+      "purpose": "256 items. Locate the hinge knuckles, clevises and cylinders that move the gear doors. Try an aft limit of 30.27 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "256 items. Locate the hinge knuckles, clevises and cylinders that move the gear doors. Try an aft limit of 30.27 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 256,
+      "suggestedAftLimit_m": 30.27,
+      "sha256": "96af0359a07aebe66374c58e85d99f2444ba4808e174c75a52c6ad5d99e864f4"
+    },
+    {
+      "path": "systems/doors.ntop",
+      "title": "Doors",
+      "purpose": "110 items. Inspect the paired stop fittings and rollers around the openings. Try an aft limit of 35.91 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "110 items. Inspect the paired stop fittings and rollers around the openings. Try an aft limit of 35.91 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 110,
+      "suggestedAftLimit_m": 35.91,
+      "sha256": "b45020939c98e619b717d9741a65936ad148e7807c36a06a17ffa72c0454d549"
+    },
+    {
+      "path": "systems/electric-brakes.ntop",
+      "title": "Electric brakes",
+      "purpose": "184 items. Zoom into a wheel stack to distinguish the rotors, stators and actuators. Try an aft limit of 31.67 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "184 items. Zoom into a wheel stack to distinguish the rotors, stators and actuators. Try an aft limit of 31.67 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 184,
+      "suggestedAftLimit_m": 31.67,
+      "sha256": "da0ee78ecbb39414f13f8e871e47f3a7b43f7c2831d26d8b1f3156da18a81966"
+    },
+    {
+      "path": "systems/fasteners.ntop",
+      "title": "Fasteners",
+      "purpose": "40,964 items. Examine the distribution of lockbolts and swaged collars. Use a close view for the smallest details. Try an aft limit of 31.45 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "40,964 items. Examine the distribution of lockbolts and swaged collars. Use a close view for the smallest details. Try an aft limit of 31.45 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 40964,
+      "suggestedAftLimit_m": 31.45,
+      "sha256": "d196c91e20b8b8cbe6f39d534f82208850b08dcc42b3a5836be39659fa1852de"
+    },
+    {
+      "path": "systems/floor.ntop",
+      "title": "Floor",
+      "purpose": "532 items. Inspect the repeated beam saddles where the cabin floor meets the frames. Try an aft limit of 28.68 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "532 items. Inspect the repeated beam saddles where the cabin floor meets the frames. Try an aft limit of 28.68 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 532,
+      "suggestedAftLimit_m": 28.68,
+      "sha256": "1b67135b914456e45796042294c07a75eb9c1805c486ce1a5ffccde7a36f740a"
+    },
+    {
+      "path": "systems/frame-joints.ntop",
+      "title": "Frame joints",
+      "purpose": "6,704 items. Compare frame angles and backing plates in the straight and tapered bays. Try an aft limit of 32.19 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "6,704 items. Compare frame angles and backing plates in the straight and tapered bays. Try an aft limit of 32.19 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 6704,
+      "suggestedAftLimit_m": 32.19,
+      "sha256": "45acf47899a118280d8d33f4d0439ba3d195eb6b89afec16c72ca6ee622338a0"
+    },
+    {
+      "path": "systems/fuel.ntop",
+      "title": "Fuel",
+      "purpose": "242 items. Follow the pickup branches and look for local supports and probe isolators. Try an aft limit of 31.86 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "242 items. Follow the pickup branches and look for local supports and probe isolators. Try an aft limit of 31.86 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 242,
+      "suggestedAftLimit_m": 31.86,
+      "sha256": "935aaf750c49ac104915d9a7d8704efe83ed7199b84b3824b886ff42913326d9"
+    },
+    {
+      "path": "systems/hydraulics.ntop",
+      "title": "Hydraulics",
+      "purpose": "453 items. Trace a servo feed back through the supports to its supply run. Try an aft limit of 32.64 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "453 items. Trace a servo feed back through the supports to its supply run. Try an aft limit of 32.64 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 453,
+      "suggestedAftLimit_m": 32.64,
+      "sha256": "bc40afaa65486bbae2bd75854b36b999b55c269b805b5189a9010994031fd721"
+    },
+    {
+      "path": "systems/insulation.ntop",
+      "title": "Insulation",
+      "purpose": "2,909 items. Inspect the blanket segments between adjacent frames. Try an aft limit of 32.52 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "2,909 items. Inspect the blanket segments between adjacent frames. Try an aft limit of 32.52 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 2909,
+      "suggestedAftLimit_m": 32.52,
+      "sha256": "98366ac8f49c207375c7e1b54cb89f3bf081ba4da443d252b8ed3a7bbe3b7d8d"
+    },
+    {
+      "path": "systems/power.ntop",
+      "title": "Power",
+      "purpose": "344 items. Look for changes in the cable support pattern at the equipment bays. Try an aft limit of 30.45 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "344 items. Look for changes in the cable support pattern at the equipment bays. Try an aft limit of 30.45 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 344,
+      "suggestedAftLimit_m": 30.45,
+      "sha256": "572f4ae91a9124ab1d622ebdbdab9a823787fe2a9aefe4f575b0757e3a20263a"
+    },
+    {
+      "path": "systems/propulsion.ntop",
+      "title": "Propulsion",
+      "purpose": "134 items. Inspect the fan case frames, reverser guides and sleeve actuators. Try an aft limit of 24.29 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "134 items. Inspect the fan case frames, reverser guides and sleeve actuators. Try an aft limit of 24.29 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 134,
+      "suggestedAftLimit_m": 24.29,
+      "sha256": "8c1db39d2bf9e1fe6dc6e53d4a500c821652ee9166396905d3421fc9554da054"
+    },
+    {
+      "path": "systems/rack-wiring.ntop",
+      "title": "Rack wiring",
+      "purpose": "19,200 items. Zoom into a single rack to see how the signal leads fan out to the connectors. Try an aft limit of 33.43 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "19,200 items. Zoom into a single rack to see how the signal leads fan out to the connectors. Try an aft limit of 33.43 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 19200,
+      "suggestedAftLimit_m": 33.43,
+      "sha256": "30a9fcbcc834e155a85b8fc78b7661e7459bed41f10179738e58bca13e572c3e"
+    },
+    {
+      "path": "systems/tail-joints.ntop",
+      "title": "Tail joints",
+      "purpose": "252 items. Follow the spar cleats and cap stiffeners through the tail. Try an aft limit of 58 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "252 items. Follow the spar cleats and cap stiffeners through the tail. Try an aft limit of 58 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 252,
+      "suggestedAftLimit_m": 58.0,
+      "sha256": "4c9625dd94ab062c635aab0f1f917ec4fc22b755fe4fd842e5ff14108508e3b5"
+    },
+    {
+      "path": "systems/transmission.ntop",
+      "title": "Transmission",
+      "purpose": "709 items. Follow the shaft train through a Cardan joint and inspect the pins. Try an aft limit of 30.1 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "709 items. Follow the shaft train through a Cardan joint and inspect the pins. Try an aft limit of 30.1 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 709,
+      "suggestedAftLimit_m": 30.1,
+      "sha256": "3b7289e25562c9831973c7b73d27505ddbe1b13fb8b2adcdc01f9d6caf3c3abc"
+    },
+    {
+      "path": "systems/undercarriage.ntop",
+      "title": "Undercarriage",
+      "purpose": "237 items. Compare the folding stays, hinge cheeks and torque links. Try an aft limit of 31.05 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "237 items. Compare the folding stays, hinge cheeks and torque links. Try an aft limit of 31.05 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 237,
+      "suggestedAftLimit_m": 31.05,
+      "sha256": "79ce538c5b5e49b4b519a4de19a07f433432b2b9bb04796318a9241678ac490b"
+    },
+    {
+      "path": "systems/water.ntop",
+      "title": "Water",
+      "purpose": "348 items. Trace galley feeds and locate their isolation valves and hangers. Try an aft limit of 28.09 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "348 items. Trace galley feeds and locate their isolation valves and hangers. Try an aft limit of 28.09 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 348,
+      "suggestedAftLimit_m": 28.09,
+      "sha256": "4c0cb68387d76a48775d33f76652f9a222b5a5d4c3ace6e76fcf03b137a8d708"
+    },
+    {
+      "path": "systems/windows.ntop",
+      "title": "Windows",
+      "purpose": "1,482 items. Compare a pane seal, retaining ring and the clips around the opening. Try an aft limit of 27.78 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "1,482 items. Compare a pane seal, retaining ring and the clips around the opening. Try an aft limit of 27.78 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 1482,
+      "suggestedAftLimit_m": 27.78,
+      "sha256": "eb017ab2e69628b8f284f64fd6946936251f31f68e81c84f7013367cfe3bce7a"
+    },
+    {
+      "path": "systems/wing-joints.ntop",
+      "title": "Wing joints",
+      "purpose": "10,604 items. Zoom into the rib shear clips, backing straps and isolation washers. Try an aft limit of 31.05 m.",
+      "inputs": [
+        {
+          "name": "Clearance",
+          "defaultSI": 0,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Positive distances expand the envelope. Start with 2 mm."
+        },
+        {
+          "name": "Aft limit",
+          "defaultSI": 65,
+          "dimension": {
+            "length": 1
+          },
+          "description": "Keep material forward of this X station. Reset to 65 m to show everything."
+        }
+      ],
+      "output": "Inspection volume",
+      "sections": [
+        {
+          "section": "01   Reference",
+          "blocks": [
+            {
+              "name": "Reference geometry",
+              "type": "implicit",
+              "visible": false,
+              "description": "10,604 items. Zoom into the rib shear clips, backing straps and isolation washers. Try an aft limit of 31.05 m."
+            }
+          ]
+        },
+        {
+          "section": "02   Allowance and cutaway",
+          "blocks": [
+            {
+              "name": "Clearance envelope",
+              "type": "implicit",
+              "visible": false,
+              "description": "The offset acts on the whole group. Adjacent parts can merge when the clearance grows."
+            },
+            {
+              "name": "Inspection volume",
+              "type": "implicit",
+              "visible": true,
+              "description": "The intersection keeps the portion ahead of Aft limit. Hide this result before showing the reference."
+            }
+          ]
+        }
+      ],
+      "items": 10604,
+      "suggestedAftLimit_m": 31.05,
+      "sha256": "dc82c19af3a9e5f7fd29c4a04d8a66635b728d79bfe911d3098d02b948a5b968"
+    }
+  ]
+}

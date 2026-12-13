@@ -1,0 +1,1459 @@
+{
+  "displayname": "Build a wing rib",
+  "description": "A planar exercise based on the first perforated port rib. The projected outline and round holes simplify the installed web.",
+  "name": "user_func_d9af82cc_925a_5c75_b26a_19715a6e8630",
+  "version": [
+    1,
+    0,
+    0
+  ],
+  "inputs": [
+    {
+      "name": "Web thickness",
+      "type": "real",
+      "dimension": {
+        "length": 1
+      },
+      "description": "Thickness normal to the section. Try 8 to 14 mm.",
+      "contents": {
+        "type": "real",
+        "value": {
+          "val": 0.011,
+          "isFinite": true,
+          "units": {
+            "length": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "Forward radius",
+      "type": "real",
+      "dimension": {
+        "length": 1
+      },
+      "description": "Independent circular cut in the projected web.",
+      "contents": {
+        "type": "real",
+        "value": {
+          "val": 0.19,
+          "isFinite": true,
+          "units": {
+            "length": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "Centre radius",
+      "type": "real",
+      "dimension": {
+        "length": 1
+      },
+      "description": "Independent circular cut in the projected web.",
+      "contents": {
+        "type": "real",
+        "value": {
+          "val": 0.25,
+          "isFinite": true,
+          "units": {
+            "length": 1
+          }
+        }
+      }
+    },
+    {
+      "name": "Aft radius",
+      "type": "real",
+      "dimension": {
+        "length": 1
+      },
+      "description": "Independent circular cut in the projected web.",
+      "contents": {
+        "type": "real",
+        "value": {
+          "val": 0.2,
+          "isFinite": true,
+          "units": {
+            "length": 1
+          }
+        }
+      }
+    }
+  ],
+  "body": [
+    {
+      "name": "Web outline",
+      "id": "web_outline",
+      "variable": true,
+      "type": "new_profile",
+      "contents": {
+        "func": "profile_from_points<list<point>>[5.20.0]",
+        "type": "new_profile",
+        "inputs": [
+          {
+            "func": "core.list<point>",
+            "type": "list<point>",
+            "inputs": [
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 23.995203,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.594431,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.152357,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.639615,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.309652,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.682935,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.467089,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.724314,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.624666,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.76372,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.782387,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.801121,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.940247,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.836372,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.098249,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.869034,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.256393,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.899575,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.414679,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.927624,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.573105,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.953252,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.731672,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.9765,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.890383,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -1.997342,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.049232,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.015755,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.208225,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.031844,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.367359,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.045764,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.526634,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.057553,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.686052,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.067285,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.84561,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.074841,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.00531,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.080479,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.165152,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.084343,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.325134,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.086306,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.485258,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.086676,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.645523,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.085409,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.805929,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.082803,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.966478,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.078822,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.127169,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.073664,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.288,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.06739,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.448973,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.059991,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.610086,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.051695,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.771343,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -2.042613,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.771343,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.899423,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.610086,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.878577,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.448973,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.857921,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.288,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.837568,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 28.127169,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.817391,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.966478,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.797442,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.805929,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.7778,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.645523,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.758326,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.485258,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.739139,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.325134,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.720243,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.165152,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.701573,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 27.00531,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.683264,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.84561,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.665271,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.686052,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.647521,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.526634,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.63027,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.367359,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.613381,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.208225,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.596741,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 26.049232,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.580899,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.890383,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.565415,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.731672,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.550349,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.573105,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.536274,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.414679,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.52278,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.256393,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.510019,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 25.098249,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.4984,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.940247,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.487792,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.782387,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.478487,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.624666,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.470704,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.467089,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.464236,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.309652,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.459556,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 24.152357,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.45709,
+                    "isFinite": true
+                  }
+                ]
+              },
+              {
+                "type": "point",
+                "value": [
+                  {
+                    "val": 23.995203,
+                    "isFinite": true
+                  },
+                  {
+                    "val": 3.54,
+                    "isFinite": true
+                  },
+                  {
+                    "val": -0.456675,
+                    "isFinite": true
+                  }
+                ]
+              }
+            ],
+            "id": "op2",
+            "name": "core.list"
+          }
+        ],
+        "id": "op1",
+        "name": "profile_from_points"
+      },
+      "metadata": {
+        "description": "Projected XZ perimeter of the first perforated port rib. Expand the point list to inspect the section."
+      }
+    },
+    {
+      "name": "Solid web",
+      "id": "solid_web",
+      "variable": true,
+      "type": "implicit",
+      "contents": {
+        "func": "extrude<new_profile,real,real,bool,vector>[5.20.0]",
+        "type": "implicit",
+        "inputs": [
+          {
+            "ref": {
+              "id": "web_outline"
+            },
+            "props": []
+          },
+          {
+            "input": 0,
+            "props": []
+          },
+          {
+            "type": "real",
+            "value": {
+              "val": 0,
+              "isFinite": true,
+              "units": {
+                "angle": 1
+              }
+            }
+          },
+          {
+            "type": "bool",
+            "value": {
+              "val": true
+            }
+          },
+          {
+            "type": "vector",
+            "value": {
+              "units": {},
+              "value": [
+                {
+                  "val": 0,
+                  "isFinite": true
+                },
+                {
+                  "val": 1,
+                  "isFinite": true
+                },
+                {
+                  "val": 0,
+                  "isFinite": true
+                }
+              ]
+            }
+          }
+        ],
+        "id": "op3",
+        "name": "extrude"
+      },
+      "metadata": {
+        "description": "Extrude the profile along the span. Change Web thickness in Inputs."
+      }
+    },
+    {
+      "name": "Forward opening",
+      "id": "forward_opening",
+      "variable": true,
+      "type": "cylinder",
+      "contents": {
+        "func": "cylinder<point,point,real>",
+        "type": "cylinder",
+        "inputs": [
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 24.875253915786743,
+                "isFinite": true
+              },
+              {
+                "val": 3,
+                "isFinite": true
+              },
+              {
+                "val": -1.1661162078380585,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 24.875253915786743,
+                "isFinite": true
+              },
+              {
+                "val": 4,
+                "isFinite": true
+              },
+              {
+                "val": -1.1661162078380585,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "input": 1,
+            "props": []
+          }
+        ],
+        "id": "op4",
+        "name": "cylinder"
+      },
+      "metadata": {
+        "description": "A through cutter normal to the projected web. Change its radius above."
+      }
+    },
+    {
+      "name": "Centre opening",
+      "id": "centre_opening",
+      "variable": true,
+      "type": "cylinder",
+      "contents": {
+        "func": "cylinder<point,point,real>",
+        "type": "cylinder",
+        "inputs": [
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 26.367573380470276,
+                "isFinite": true
+              },
+              {
+                "val": 3,
+                "isFinite": true
+              },
+              {
+                "val": -1.3430865444242954,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 26.367573380470276,
+                "isFinite": true
+              },
+              {
+                "val": 4,
+                "isFinite": true
+              },
+              {
+                "val": -1.3430865444242954,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "input": 2,
+            "props": []
+          }
+        ],
+        "id": "op5",
+        "name": "cylinder"
+      },
+      "metadata": {
+        "description": "A through cutter normal to the projected web. Change its radius above."
+      }
+    },
+    {
+      "name": "Aft opening",
+      "id": "aft_opening",
+      "variable": true,
+      "type": "cylinder",
+      "contents": {
+        "func": "cylinder<point,point,real>",
+        "type": "cylinder",
+        "inputs": [
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 27.87242603302002,
+                "isFinite": true
+              },
+              {
+                "val": 3,
+                "isFinite": true
+              },
+              {
+                "val": -1.4462698511779308,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "type": "point",
+            "value": [
+              {
+                "val": 27.87242603302002,
+                "isFinite": true
+              },
+              {
+                "val": 4,
+                "isFinite": true
+              },
+              {
+                "val": -1.4462698511779308,
+                "isFinite": true
+              }
+            ]
+          },
+          {
+            "input": 3,
+            "props": []
+          }
+        ],
+        "id": "op6",
+        "name": "cylinder"
+      },
+      "metadata": {
+        "description": "A through cutter normal to the projected web. Change its radius above."
+      }
+    },
+    {
+      "name": "Perforated rib",
+      "id": "perforated_rib",
+      "variable": true,
+      "type": "implicit",
+      "contents": {
+        "func": "boolean_subtract<blend_enum,real_field,implicit,list<implicit>>[5.44.0]",
+        "type": "implicit",
+        "inputs": [
+          {
+            "type": "blend_enum",
+            "value": {
+              "enum": 0
+            }
+          },
+          {
+            "type": "real",
+            "value": {
+              "val": 0,
+              "isFinite": true,
+              "units": {
+                "length": 1
+              }
+            }
+          },
+          {
+            "ref": {
+              "id": "solid_web"
+            },
+            "props": []
+          },
+          {
+            "func": "core.list<implicit>",
+            "type": "list<implicit>",
+            "inputs": [
+              {
+                "ref": {
+                  "id": "forward_opening"
+                },
+                "props": []
+              },
+              {
+                "ref": {
+                  "id": "centre_opening"
+                },
+                "props": []
+              },
+              {
+                "ref": {
+                  "id": "aft_opening"
+                },
+                "props": []
+              }
+            ],
+            "id": "op8",
+            "name": "core.list"
+          }
+        ],
+        "id": "op7",
+        "name": "boolean_subtract"
+      },
+      "metadata": {
+        "description": "Subtract all openings together. Show Solid web on its own to compare."
+      }
+    }
+  ],
+  "namespaces": []
+}
