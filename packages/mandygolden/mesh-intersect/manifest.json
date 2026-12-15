@@ -1,0 +1,18 @@
+{
+    "id": "mesh-intersect",
+    "type": "Block",
+    "title": "Mesh Intersect",
+    "summary": "Returns the volume common to a list of closed meshes as one closed mesh without remeshing. The meshes are cut only along their seams and the patches that bound the common volume are kept, so the output triangles are the input triangles.",
+    "author": "mandygolden",
+    "version": "1.0.4",
+    "ntopVersion": "6.6.2",
+    "license": "MIT",
+    "domain": "Geometry",
+    "complexity": "Intermediate",
+    "tags": ["mesh", "boolean", "intersect", "intersect-meshes", "merge-and-weld", "no-remesh", "ai-assisted"],
+    "preview": "geometry",
+    "coverImage": "cover.png",
+    "packageFile": "Mesh Intersect.ntop",
+    "application": "Mesh booleans that keep the input faces",
+    "aiModel": "Claude"
+}

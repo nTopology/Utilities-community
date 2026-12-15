@@ -1,0 +1,18 @@
+{
+    "id": "mesh-subtract",
+    "type": "Block",
+    "title": "Mesh Subtract",
+    "summary": "Cuts a list of tool meshes out of a target mesh and returns one closed mesh without remeshing. The meshes are cut only along their seams; target faces outside the tools and tool faces inside the target are kept as they were.",
+    "author": "mandygolden",
+    "version": "1.0.3",
+    "ntopVersion": "6.6.2",
+    "license": "MIT",
+    "domain": "Geometry",
+    "complexity": "Intermediate",
+    "tags": ["mesh", "boolean", "subtract", "intersect-meshes", "merge-and-weld", "no-remesh", "ai-assisted"],
+    "preview": "geometry",
+    "coverImage": "cover.png",
+    "packageFile": "Mesh Subtract.ntop",
+    "application": "Mesh booleans that keep the input faces",
+    "aiModel": "Claude"
+}
