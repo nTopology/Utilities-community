@@ -1,0 +1,18 @@
+{
+    "id": "tree-supports",
+    "type": "Block",
+    "title": "Tree Supports",
+    "summary": "Native, parametric tree supports for any implicit part. Contacts on the overhangs branch onto a trunk grid, route down to the build plate clear of the part (trees inside holes escape at the branch angle), and thicken into tapered struts.",
+    "author": "mandygolden",
+    "version": "1.0.0",
+    "ntopVersion": "6.5.3",
+    "license": "MIT",
+    "domain": "Additive Manufacturing",
+    "complexity": "Advanced",
+    "tags": ["supports", "tree-supports", "overhang", "lattice", "scalar-field", "additive-manufacturing", "ai-assisted"],
+    "preview": "geometry",
+    "coverImage": "cover.png",
+    "packageFile": "Tree Supports.ntop",
+    "application": "Minimal-contact AM support structures",
+    "aiModel": "Claude"
+}
