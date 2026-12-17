@@ -1,0 +1,30 @@
+{
+  "description": "Inspection model in metres. X aft, Y port, Z up. Toggle colored groups in the tree.",
+  "inputs": [
+    {
+      "description": "0 retracted, 1 deployed. Slats and flaps follow separate axes.",
+      "name": "High lift",
+      "type": "real",
+      "value": 1
+    },
+    {
+      "description": "0 closed, 1 raised. Includes symmetric aileron travel.",
+      "name": "Spoilers",
+      "type": "real",
+      "value": 0.5
+    },
+    {
+      "description": "0 neutral, 1 moves elevators and rudder to the study pose.",
+      "name": "Tail travel",
+      "type": "real",
+      "value": 0.25
+    },
+    {
+      "description": "0 stowed, 1 extended with doors open. Inspect positions only.",
+      "name": "Gear travel",
+      "type": "real",
+      "value": 1
+    }
+  ],
+  "title": "787-9 aircraft"
+}

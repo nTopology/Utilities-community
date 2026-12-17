@@ -1,0 +1,1697 @@
+[
+  {
+    "group": "engines",
+    "block": "Pylons",
+    "parts": [
+      "Pylon_L",
+      "Pylon_R",
+      "CoverJoint"
+    ],
+    "triangles": 27568,
+    "color": "aabcc9"
+  },
+  {
+    "group": "engines",
+    "block": "Exhaust and heat shields",
+    "parts": [
+      "Afterbody",
+      "CoreFairing",
+      "ExitRim",
+      "HeatShield",
+      "Nozzle",
+      "Plug"
+    ],
+    "triangles": 79748,
+    "color": "736e67"
+  },
+  {
+    "group": "engines",
+    "block": "Chevron cowls",
+    "parts": [
+      "Chevrons"
+    ],
+    "triangles": 502848,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "engines",
+    "block": "Fan hubs and ducts",
+    "parts": [
+      "DarkFan",
+      "Spinner",
+      "Throat"
+    ],
+    "triangles": 7288,
+    "color": "202c38"
+  },
+  {
+    "group": "fuselage",
+    "block": "Door panels",
+    "parts": [
+      "Doors"
+    ],
+    "triangles": 23168,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "fuselage",
+    "block": "Belt line",
+    "parts": [
+      "CargoRibbon",
+      "Ribbon"
+    ],
+    "triangles": 6796,
+    "color": "609ada"
+  },
+  {
+    "group": "fuselage",
+    "block": "Lower shell",
+    "parts": [
+      "CargoLower",
+      "BellyBlue"
+    ],
+    "triangles": 67144,
+    "color": "133766"
+  },
+  {
+    "group": "engines",
+    "block": "Fan blades",
+    "parts": [
+      "Fan"
+    ],
+    "triangles": 51840,
+    "color": "81919d"
+  },
+  {
+    "group": "fuselage",
+    "block": "Door fittings",
+    "parts": [
+      "FrameLine",
+      "Handles",
+      "Hinges"
+    ],
+    "triangles": 8420,
+    "color": "81919d"
+  },
+  {
+    "group": "fuselage",
+    "block": "Passenger windows",
+    "parts": [
+      "Glazing",
+      "Reveal",
+      "Seal"
+    ],
+    "triangles": 75072,
+    "color": "202c38"
+  },
+  {
+    "group": "fuselage",
+    "block": "Window frames",
+    "parts": [
+      "Glint",
+      "Surround",
+      "Titanium"
+    ],
+    "triangles": 45284,
+    "color": "aabcc9"
+  },
+  {
+    "group": "engines",
+    "block": "Inlet lips",
+    "parts": [
+      "Inlet",
+      "TipRing"
+    ],
+    "triangles": 5760,
+    "color": "81919d"
+  },
+  {
+    "group": "engines",
+    "block": "Latches and seams",
+    "parts": [
+      "Latches",
+      "Seams"
+    ],
+    "triangles": 2992,
+    "color": "202c38"
+  },
+  {
+    "group": "engines",
+    "block": "Spinner stripe",
+    "parts": [
+      "SpinnerStripe"
+    ],
+    "triangles": 476,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "fuselage",
+    "block": "Windshield",
+    "parts": [
+      "Windshield",
+      "Wiper"
+    ],
+    "triangles": 19744,
+    "color": "202c38"
+  },
+  {
+    "group": "spoilers",
+    "block": "Aileron - port",
+    "parts": [
+      "Aileron_L"
+    ],
+    "triangles": 2966,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          37.52353160070257,
+          21.468,
+          1.331926046217982
+        ],
+        [
+          39.44807092959051,
+          24.978,
+          1.7704073238436409
+        ]
+      ],
+      "degrees": 12,
+      "translation_m": [
+        0.046,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Aileron - starboard",
+    "parts": [
+      "Aileron_R"
+    ],
+    "triangles": 2966,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          37.52353160070257,
+          -21.468,
+          1.331926046217982
+        ],
+        [
+          39.44807092959051,
+          -24.978,
+          1.7704073238436409
+        ]
+      ],
+      "degrees": 12,
+      "translation_m": [
+        0.046,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "group": "tail",
+    "block": "Elevator - port",
+    "parts": [
+      "Elevator_L"
+    ],
+    "triangles": 7132,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          57.65330141626901,
+          1.28,
+          0.6102319319217743
+        ],
+        [
+          61.98806638173702,
+          9.536,
+          1.7136520498243437
+        ]
+      ],
+      "degrees": -16,
+      "translation_m": [
+        0.089,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "group": "tail",
+    "block": "Elevator - starboard",
+    "parts": [
+      "Elevator_R"
+    ],
+    "triangles": 7132,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          57.65330141626901,
+          -1.28,
+          0.6102319319217743
+        ],
+        [
+          61.98806638173702,
+          -9.536,
+          1.7136520498243437
+        ]
+      ],
+      "degrees": 16,
+      "translation_m": [
+        0.089,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "group": "tail",
+    "block": "Vertical fin",
+    "parts": [
+      "FixedFin"
+    ],
+    "triangles": 27898,
+    "color": "133766"
+  },
+  {
+    "group": "tail",
+    "block": "Stabilizer - port",
+    "parts": [
+      "FixedStabilizer_L"
+    ],
+    "triangles": 32208,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "tail",
+    "block": "Stabilizer - starboard",
+    "parts": [
+      "FixedStabilizer_R"
+    ],
+    "triangles": 32208,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "wing",
+    "block": "Fixed wing - port",
+    "parts": [
+      "FixedTrack14_L",
+      "FixedTrack18_L",
+      "FixedTrack8_L",
+      "GuidePin_Flaperon_L",
+      "GuidePin_FlapIn_L",
+      "GuidePin_FlapOut_L",
+      "GuidePin_SlatIn_L",
+      "GuidePin_SlatOut1_L",
+      "GuidePin_SlatOut2_L",
+      "GuidePin_SlatOut3_L",
+      "GuidePin_SlatOut4_L",
+      "GuidePin_SlatOut5_L",
+      "Guide_Flaperon_L",
+      "Guide_FlapIn_L",
+      "Guide_FlapOut_L",
+      "Guide_SlatIn_L",
+      "Guide_SlatOut1_L",
+      "Guide_SlatOut2_L",
+      "Guide_SlatOut3_L",
+      "Guide_SlatOut4_L",
+      "Guide_SlatOut5_L",
+      "FixedWing_L"
+    ],
+    "triangles": 73848,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "wing",
+    "block": "Fixed wing - starboard",
+    "parts": [
+      "FixedTrack14_R",
+      "FixedTrack18_R",
+      "FixedTrack8_R",
+      "GuidePin_Flaperon_R",
+      "GuidePin_FlapIn_R",
+      "GuidePin_FlapOut_R",
+      "GuidePin_SlatIn_R",
+      "GuidePin_SlatOut1_R",
+      "GuidePin_SlatOut2_R",
+      "GuidePin_SlatOut3_R",
+      "GuidePin_SlatOut4_R",
+      "GuidePin_SlatOut5_R",
+      "Guide_Flaperon_R",
+      "Guide_FlapIn_R",
+      "Guide_FlapOut_R",
+      "Guide_SlatIn_R",
+      "Guide_SlatOut1_R",
+      "Guide_SlatOut2_R",
+      "Guide_SlatOut3_R",
+      "Guide_SlatOut4_R",
+      "Guide_SlatOut5_R",
+      "FixedWing_R"
+    ],
+    "triangles": 73856,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "devices",
+    "block": "Flaperon - port",
+    "parts": [
+      "Flaperon_L",
+      "Bolt_Flaperon_L",
+      "Inset_Flaperon_L",
+      "Liner_Flaperon_L",
+      "Lip_Flaperon_L",
+      "TrackCap_Flaperon_L",
+      "TrackWeb_Flaperon_L"
+    ],
+    "triangles": 5680,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          33.098710000000004,
+          10.304,
+          -0.23165067540556794
+        ],
+        [
+          33.63331,
+          12.284,
+          0.08302413947695442
+        ]
+      ],
+      "degrees": 12,
+      "translation_m": [
+        0.13,
+        0,
+        -0.021
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Flaperon - starboard",
+    "parts": [
+      "Flaperon_R",
+      "Bolt_Flaperon_R",
+      "Inset_Flaperon_R",
+      "Liner_Flaperon_R",
+      "Lip_Flaperon_R",
+      "TrackCap_Flaperon_R",
+      "TrackWeb_Flaperon_R"
+    ],
+    "triangles": 5680,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          33.098710000000004,
+          -10.304,
+          -0.23165067540556794
+        ],
+        [
+          33.63331,
+          -12.284,
+          0.08302413947695442
+        ]
+      ],
+      "degrees": -12,
+      "translation_m": [
+        0.13,
+        0,
+        -0.021
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Inboard flap - port",
+    "parts": [
+      "FlapIn_L",
+      "Track8_L",
+      "Bolt_FlapIn_L",
+      "Inset_FlapIn_L",
+      "Liner_FlapIn_L",
+      "Lip_FlapIn_L",
+      "TrackCap_FlapIn_L",
+      "TrackWeb_FlapIn_L"
+    ],
+    "triangles": 12434,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          32.6764690601,
+          3.516,
+          -1.5609447893872803
+        ],
+        [
+          32.95001743170115,
+          10.272,
+          -0.23671702937165293
+        ]
+      ],
+      "degrees": 23,
+      "translation_m": [
+        0.7,
+        0,
+        -0.25
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Inboard flap - starboard",
+    "parts": [
+      "FlapIn_R",
+      "Track8_R",
+      "Bolt_FlapIn_R",
+      "Inset_FlapIn_R",
+      "Liner_FlapIn_R",
+      "Lip_FlapIn_R",
+      "TrackCap_FlapIn_R",
+      "TrackWeb_FlapIn_R"
+    ],
+    "triangles": 12436,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          32.6764690601,
+          -3.516,
+          -1.5609447893872803
+        ],
+        [
+          32.95001743170115,
+          -10.272,
+          -0.23671702937165293
+        ]
+      ],
+      "degrees": -23,
+      "translation_m": [
+        0.7,
+        0,
+        -0.25
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard flap - port",
+    "parts": [
+      "FlapOut_L",
+      "Track14_L",
+      "Track18_L",
+      "Bolt_FlapOut_L",
+      "Inset_FlapOut_L",
+      "Liner_FlapOut_L",
+      "Lip_FlapOut_L",
+      "TrackCap_FlapOut_L",
+      "TrackWeb_FlapOut_L"
+    ],
+    "triangles": 19824,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          33.29866848816029,
+          12.36,
+          0.08973286992352994
+        ],
+        [
+          37.493331511839706,
+          21.112000000000002,
+          1.2977999621214074
+        ]
+      ],
+      "degrees": 24,
+      "translation_m": [
+        0.51,
+        0,
+        -0.2
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard flap - starboard",
+    "parts": [
+      "FlapOut_R",
+      "Track14_R",
+      "Track18_R",
+      "Bolt_FlapOut_R",
+      "Inset_FlapOut_R",
+      "Liner_FlapOut_R",
+      "Lip_FlapOut_R",
+      "TrackCap_FlapOut_R",
+      "TrackWeb_FlapOut_R"
+    ],
+    "triangles": 19822,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          33.29866848816029,
+          -12.36,
+          0.08973286992352994
+        ],
+        [
+          37.493331511839706,
+          -21.112000000000002,
+          1.2977999621214074
+        ]
+      ],
+      "degrees": -24,
+      "translation_m": [
+        0.51,
+        0,
+        -0.2
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Krueger panel - port",
+    "parts": [
+      "Krueger_L"
+    ],
+    "triangles": 306,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          26.152717909638106,
+          8.74,
+          -0.49323595531780423
+        ],
+        [
+          26.320370627940388,
+          8.99,
+          -0.46711042806694836
+        ]
+      ],
+      "degrees": 107,
+      "translation_m": [
+        0,
+        0,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Krueger panel - starboard",
+    "parts": [
+      "Krueger_R"
+    ],
+    "triangles": 306,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          26.152717909638106,
+          -8.74,
+          -0.49323595531780423
+        ],
+        [
+          26.320370627940388,
+          -8.99,
+          -0.46711042806694836
+        ]
+      ],
+      "degrees": -107,
+      "translation_m": [
+        0,
+        0,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "tail",
+    "block": "Rudder",
+    "parts": [
+      "Rudder"
+    ],
+    "triangles": 14912,
+    "color": "133766",
+    "motion": {
+      "axis_m": [
+        [
+          55.780037255060236,
+          0.0,
+          2.4306614625317002
+        ],
+        [
+          61.066951014460265,
+          0.0,
+          11.468210697531697
+        ]
+      ],
+      "degrees": -24,
+      "translation_m": [
+        0.14,
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Inboard slat - port",
+    "parts": [
+      "SlatIn_L",
+      "Bolt_SlatIn_L",
+      "Inset_SlatIn_L",
+      "Liner_SlatIn_L",
+      "Lip_SlatIn_L",
+      "TrackCap_SlatIn_L",
+      "TrackWeb_SlatIn_L"
+    ],
+    "triangles": 8276,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          23.207084056296477,
+          3.496,
+          -0.9464792902329399
+        ],
+        [
+          26.299178171456226,
+          8.383,
+          -0.3753902218651388
+        ]
+      ],
+      "degrees": -16,
+      "translation_m": [
+        -0.315,
+        0.145,
+        -0.07
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Inboard slat - starboard",
+    "parts": [
+      "SlatIn_R",
+      "Bolt_SlatIn_R",
+      "Inset_SlatIn_R",
+      "Liner_SlatIn_R",
+      "Lip_SlatIn_R",
+      "TrackCap_SlatIn_R",
+      "TrackWeb_SlatIn_R"
+    ],
+    "triangles": 8276,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          23.207084056296477,
+          -3.496,
+          -0.9464792902329399
+        ],
+        [
+          26.299178171456226,
+          -8.383,
+          -0.3753902218651388
+        ]
+      ],
+      "degrees": 16,
+      "translation_m": [
+        -0.315,
+        -0.145,
+        -0.07
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 1 - port",
+    "parts": [
+      "SlatOut1_L",
+      "Bolt_SlatOut1_L",
+      "Inset_SlatOut1_L",
+      "Liner_SlatOut1_L",
+      "Lip_SlatOut1_L",
+      "TrackCap_SlatOut1_L",
+      "TrackWeb_SlatOut1_L"
+    ],
+    "triangles": 6404,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          27.506020799999998,
+          10.294,
+          -0.19074162158486124
+        ],
+        [
+          29.6131268,
+          13.299,
+          0.15165032335997675
+        ]
+      ],
+      "degrees": -20,
+      "translation_m": [
+        -0.255,
+        0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 1 - starboard",
+    "parts": [
+      "SlatOut1_R",
+      "Bolt_SlatOut1_R",
+      "Inset_SlatOut1_R",
+      "Liner_SlatOut1_R",
+      "Lip_SlatOut1_R",
+      "TrackCap_SlatOut1_R",
+      "TrackWeb_SlatOut1_R"
+    ],
+    "triangles": 6404,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          27.506020799999998,
+          -10.294,
+          -0.19074162158486124
+        ],
+        [
+          29.6131268,
+          -13.299,
+          0.15165032335997675
+        ]
+      ],
+      "degrees": 20,
+      "translation_m": [
+        -0.255,
+        -0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 2 - port",
+    "parts": [
+      "SlatOut2_L",
+      "Bolt_SlatOut2_L",
+      "Inset_SlatOut2_L",
+      "Liner_SlatOut2_L",
+      "Lip_SlatOut2_L",
+      "TrackCap_SlatOut2_L",
+      "TrackWeb_SlatOut2_L"
+    ],
+    "triangles": 6632,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          29.6355652,
+          13.331,
+          0.15564621068934742
+        ],
+        [
+          31.8029744,
+          16.422,
+          0.5486844745865329
+        ]
+      ],
+      "degrees": -20,
+      "translation_m": [
+        -0.255,
+        0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 2 - starboard",
+    "parts": [
+      "SlatOut2_R",
+      "Bolt_SlatOut2_R",
+      "Inset_SlatOut2_R",
+      "Liner_SlatOut2_R",
+      "Lip_SlatOut2_R",
+      "TrackCap_SlatOut2_R",
+      "TrackWeb_SlatOut2_R"
+    ],
+    "triangles": 6632,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          29.6355652,
+          -13.331,
+          0.15564621068934742
+        ],
+        [
+          31.8029744,
+          -16.422,
+          0.5486844745865329
+        ]
+      ],
+      "degrees": 20,
+      "translation_m": [
+        -0.255,
+        -0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 3 - port",
+    "parts": [
+      "SlatOut3_L",
+      "Bolt_SlatOut3_L",
+      "Inset_SlatOut3_L",
+      "Liner_SlatOut3_L",
+      "Lip_SlatOut3_L",
+      "TrackCap_SlatOut3_L",
+      "TrackWeb_SlatOut3_L"
+    ],
+    "triangles": 6816,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          31.8254128,
+          16.453999999999997,
+          0.5527495828597608
+        ],
+        [
+          33.9886148,
+          19.539,
+          0.952510879429239
+        ]
+      ],
+      "degrees": -20,
+      "translation_m": [
+        -0.255,
+        0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 3 - starboard",
+    "parts": [
+      "SlatOut3_R",
+      "Bolt_SlatOut3_R",
+      "Inset_SlatOut3_R",
+      "Liner_SlatOut3_R",
+      "Lip_SlatOut3_R",
+      "TrackCap_SlatOut3_R",
+      "TrackWeb_SlatOut3_R"
+    ],
+    "triangles": 6816,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          31.8254128,
+          -16.453999999999997,
+          0.5527495828597608
+        ],
+        [
+          33.9886148,
+          -19.539,
+          0.952510879429239
+        ]
+      ],
+      "degrees": 20,
+      "translation_m": [
+        -0.255,
+        -0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 4 - port",
+    "parts": [
+      "SlatOut4_L",
+      "Bolt_SlatOut4_L",
+      "Inset_SlatOut4_L",
+      "Liner_SlatOut4_L",
+      "Lip_SlatOut4_L",
+      "TrackCap_SlatOut4_L",
+      "TrackWeb_SlatOut4_L"
+    ],
+    "triangles": 6946,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          34.0110532,
+          19.570999999999998,
+          0.956621970562711
+        ],
+        [
+          36.12447,
+          22.585,
+          1.340334823518449
+        ]
+      ],
+      "degrees": -20,
+      "translation_m": [
+        -0.255,
+        0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 4 - starboard",
+    "parts": [
+      "SlatOut4_R",
+      "Bolt_SlatOut4_R",
+      "Inset_SlatOut4_R",
+      "Liner_SlatOut4_R",
+      "Lip_SlatOut4_R",
+      "TrackCap_SlatOut4_R",
+      "TrackWeb_SlatOut4_R"
+    ],
+    "triangles": 6946,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          34.0110532,
+          -19.570999999999998,
+          0.956621970562711
+        ],
+        [
+          36.12447,
+          -22.585,
+          1.340334823518449
+        ]
+      ],
+      "degrees": 20,
+      "translation_m": [
+        -0.255,
+        -0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 5 - port",
+    "parts": [
+      "SlatOut5_L",
+      "Bolt_SlatOut5_L",
+      "Inset_SlatOut5_L",
+      "Liner_SlatOut5_L",
+      "Lip_SlatOut5_L",
+      "TrackCap_SlatOut5_L",
+      "TrackWeb_SlatOut5_L"
+    ],
+    "triangles": 8404,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          36.14551616,
+          22.616999999999997,
+          1.3443334742741837
+        ],
+        [
+          38.8856331,
+          26.786,
+          1.861489820742113
+        ]
+      ],
+      "degrees": -20,
+      "translation_m": [
+        -0.255,
+        0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Outboard slat 5 - starboard",
+    "parts": [
+      "SlatOut5_R",
+      "Bolt_SlatOut5_R",
+      "Inset_SlatOut5_R",
+      "Liner_SlatOut5_R",
+      "Lip_SlatOut5_R",
+      "TrackCap_SlatOut5_R",
+      "TrackWeb_SlatOut5_R"
+    ],
+    "triangles": 8404,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          36.14551616,
+          -22.616999999999997,
+          1.3443334742741837
+        ],
+        [
+          38.8856331,
+          -26.786,
+          1.861489820742113
+        ]
+      ],
+      "degrees": 20,
+      "translation_m": [
+        -0.255,
+        -0.112,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 1 - port",
+    "parts": [
+      "SpoilerIn1_L"
+    ],
+    "triangles": 942,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.201579048256676,
+          4.326,
+          -1.0254591840235385
+        ],
+        [
+          31.443337346732026,
+          6.234,
+          -0.6629349797450454
+        ]
+      ],
+      "degrees": -36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 1 - starboard",
+    "parts": [
+      "SpoilerIn1_R"
+    ],
+    "triangles": 942,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.201579048256676,
+          -4.326,
+          -1.0254591840235385
+        ],
+        [
+          31.443337346732026,
+          -6.234,
+          -0.6629349797450454
+        ]
+      ],
+      "degrees": 36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 2 - port",
+    "parts": [
+      "SpoilerIn2_L"
+    ],
+    "triangles": 990,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.447391392805464,
+          6.266,
+          -0.6572806364291593
+        ],
+        [
+          31.694186108523287,
+          8.214,
+          -0.32353639610241475
+        ]
+      ],
+      "degrees": -36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 2 - starboard",
+    "parts": [
+      "SpoilerIn2_R"
+    ],
+    "triangles": 990,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.447391392805464,
+          -6.266,
+          -0.6572806364291593
+        ],
+        [
+          31.694186108523287,
+          -8.214,
+          -0.32353639610241475
+        ]
+      ],
+      "degrees": 36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 3 - port",
+    "parts": [
+      "SpoilerIn3_L"
+    ],
+    "triangles": 1034,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.69824026617802,
+          8.246,
+          -0.31830421143073784
+        ],
+        [
+          31.937914193149112,
+          10.234,
+          -0.019134557370908724
+        ]
+      ],
+      "degrees": -36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Inboard spoiler 3 - starboard",
+    "parts": [
+      "SpoilerIn3_R"
+    ],
+    "triangles": 1034,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          31.69824026617802,
+          -8.246,
+          -0.31830421143073784
+        ],
+        [
+          31.937914193149112,
+          -10.234,
+          -0.019134557370908724
+        ]
+      ],
+      "degrees": 36,
+      "translation_m": [
+        0,
+        0,
+        0.027
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 1 - port",
+    "parts": [
+      "SpoilerOut1_L"
+    ],
+    "triangles": 1018,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          32.52193901833261,
+          12.566,
+          0.32156453844670235
+        ],
+        [
+          33.570579258531964,
+          14.594,
+          0.6018514376139468
+        ]
+      ],
+      "degrees": -39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 1 - starboard",
+    "parts": [
+      "SpoilerOut1_R"
+    ],
+    "triangles": 1018,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          32.52193901833261,
+          -12.566,
+          0.32156453844670235
+        ],
+        [
+          33.570579258531964,
+          -14.594,
+          0.6018514376139468
+        ]
+      ],
+      "degrees": 39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 2 - port",
+    "parts": [
+      "SpoilerOut2_L"
+    ],
+    "triangles": 1034,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          33.58708617500401,
+          14.626,
+          0.6059977106837298
+        ],
+        [
+          34.69013519341063,
+          16.764000000000003,
+          0.8704907849786122
+        ]
+      ],
+      "degrees": -39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 2 - starboard",
+    "parts": [
+      "SpoilerOut2_R"
+    ],
+    "triangles": 1034,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          33.58708617500401,
+          -14.626,
+          0.6059977106837298
+        ],
+        [
+          34.69013519341063,
+          -16.764000000000003,
+          0.8704907849786122
+        ]
+      ],
+      "degrees": 39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 3 - port",
+    "parts": [
+      "SpoilerOut3_L"
+    ],
+    "triangles": 1046,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          34.70664643661195,
+          16.796,
+          0.874346155569206
+        ],
+        [
+          35.80982856478951,
+          18.934,
+          1.1355360857945387
+        ]
+      ],
+      "degrees": -39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 3 - starboard",
+    "parts": [
+      "SpoilerOut3_R"
+    ],
+    "triangles": 1046,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          34.70664643661195,
+          -16.796,
+          0.874346155569206
+        ],
+        [
+          35.80982856478951,
+          -18.934,
+          1.1355360857945387
+        ]
+      ],
+      "degrees": 39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 4 - port",
+    "parts": [
+      "SpoilerOut4_L"
+    ],
+    "triangles": 1054,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          35.82633995633217,
+          18.965999999999998,
+          1.1392062655554684
+        ],
+        [
+          36.920540197357646,
+          21.084000000000003,
+          1.3823527626459653
+        ]
+      ],
+      "degrees": -39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "spoilers",
+    "block": "Outboard spoiler 4 - starboard",
+    "parts": [
+      "SpoilerOut4_R"
+    ],
+    "triangles": 1054,
+    "color": "b7cbdc",
+    "motion": {
+      "axis_m": [
+        [
+          35.82633995633217,
+          -18.965999999999998,
+          1.1392062655554684
+        ],
+        [
+          36.920540197357646,
+          -21.084000000000003,
+          1.3823527626459653
+        ]
+      ],
+      "degrees": 39,
+      "translation_m": [
+        0,
+        0,
+        0.026
+      ]
+    }
+  },
+  {
+    "group": "gear",
+    "block": "Nose door - port",
+    "parts": [
+      "NoseDoor_L"
+    ],
+    "triangles": 1242,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Nose tab - port",
+    "parts": [
+      "NoseTab_L"
+    ],
+    "triangles": 383,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Inner door - port",
+    "parts": [
+      "InnerDoor_L"
+    ],
+    "triangles": 792,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Outer doors - port",
+    "parts": [
+      "WingDoor_L",
+      "OuterDoor_L"
+    ],
+    "triangles": 1136,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Nose door - starboard",
+    "parts": [
+      "NoseDoor_R"
+    ],
+    "triangles": 1225,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Nose tab - starboard",
+    "parts": [
+      "NoseTab_R"
+    ],
+    "triangles": 377,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Inner door - starboard",
+    "parts": [
+      "InnerDoor_R"
+    ],
+    "triangles": 792,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Outer doors - starboard",
+    "parts": [
+      "WingDoor_R",
+      "OuterDoor_R"
+    ],
+    "triangles": 1134,
+    "color": "81919d"
+  },
+  {
+    "group": "fuselage",
+    "block": "Upper shell",
+    "parts": [
+      "Barrel"
+    ],
+    "triangles": 124650,
+    "color": "e2e8ed"
+  },
+  {
+    "group": "gear",
+    "block": "Nose wheels and strut",
+    "parts": [
+      "Nose_nose_GearGrey",
+      "Nose_nose_Chrome",
+      "Nose_nose_White",
+      "Nose_nose_Tire"
+    ],
+    "triangles": 15568,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Main strut - port",
+    "parts": [
+      "Port_strut_GearGrey",
+      "Port_strut_Chrome",
+      "Port_strut_White"
+    ],
+    "triangles": 2128,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Main truck - port",
+    "parts": [
+      "Port_truck_GearGrey",
+      "Port_truck_Chrome",
+      "Port_truck_Tire",
+      "Port_truck_White"
+    ],
+    "triangles": 28236,
+    "color": "202c38"
+  },
+  {
+    "group": "gear",
+    "block": "Main strut - starboard",
+    "parts": [
+      "Starboard_strut_GearGrey",
+      "Starboard_strut_Chrome",
+      "Starboard_strut_White"
+    ],
+    "triangles": 2128,
+    "color": "81919d"
+  },
+  {
+    "group": "gear",
+    "block": "Main truck - starboard",
+    "parts": [
+      "Starboard_truck_GearGrey",
+      "Starboard_truck_Chrome",
+      "Starboard_truck_Tire",
+      "Starboard_truck_White"
+    ],
+    "triangles": 28236,
+    "color": "202c38"
+  },
+  {
+    "group": "fuselage",
+    "block": "Wheel wells",
+    "parts": [
+      "Well"
+    ],
+    "triangles": 216,
+    "color": "202c38"
+  },
+  {
+    "group": "devices",
+    "block": "Krueger guide - port",
+    "parts": [
+      "KruegerGuide_L"
+    ],
+    "triangles": 576,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          26.152717909638106,
+          8.74,
+          -0.49323595531780423
+        ],
+        [
+          26.320370627940388,
+          8.99,
+          -0.46711042806694836
+        ]
+      ],
+      "degrees": 0,
+      "translation_m": [
+        0,
+        0,
+        -0.075
+      ]
+    }
+  },
+  {
+    "group": "devices",
+    "block": "Krueger guide - starboard",
+    "parts": [
+      "KruegerGuide_R"
+    ],
+    "triangles": 576,
+    "color": "cad7e1",
+    "motion": {
+      "axis_m": [
+        [
+          26.152717909638106,
+          -8.74,
+          -0.49323595531780423
+        ],
+        [
+          26.320370627940388,
+          -8.99,
+          -0.46711042806694836
+        ]
+      ],
+      "degrees": 0,
+      "translation_m": [
+        0,
+        0,
+        -0.075
+      ]
+    }
+  }
+]

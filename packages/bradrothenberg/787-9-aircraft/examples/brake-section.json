@@ -1,0 +1,20 @@
+{
+  "description": "184 items. Zoom into a wheel stack to distinguish the rotors, stators and actuators. Try an aft limit of 31.67 m.",
+  "inputs": [
+    {
+      "description": "Positive distances expand the envelope. Start with 2 mm.",
+      "name": "Clearance",
+      "type": "real",
+      "units": "mm",
+      "value": 2
+    },
+    {
+      "description": "Keep material forward of this X station. Reset to 65 m to show everything.",
+      "name": "Aft limit",
+      "type": "real",
+      "units": "mm",
+      "value": 31230
+    }
+  ],
+  "title": "Electric brakes"
+}
