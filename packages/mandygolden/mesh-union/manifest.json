@@ -1,0 +1,18 @@
+{
+    "id": "mesh-union",
+    "type": "Block",
+    "title": "Mesh Union",
+    "summary": "Combines any number of closed meshes into one closed mesh without remeshing. The meshes are cut only along their seams and whole patches of the original faces are kept or dropped, so the output triangles are the input triangles.",
+    "author": "mandygolden",
+    "version": "1.0.9",
+    "ntopVersion": "6.6.2",
+    "license": "MIT",
+    "domain": "Geometry",
+    "complexity": "Intermediate",
+    "tags": ["mesh", "boolean", "union", "intersect-meshes", "merge-and-weld", "no-remesh", "ai-assisted"],
+    "preview": "geometry",
+    "coverImage": "cover.png",
+    "packageFile": "Mesh Union.ntop",
+    "application": "Mesh booleans that keep the input faces",
+    "aiModel": "Claude"
+}
