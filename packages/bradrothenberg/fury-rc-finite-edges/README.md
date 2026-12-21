@@ -117,6 +117,35 @@ built from public data. Weights, thrust, lift and drag are all estimated on this
 
 Tables, more pictures, method, checks and limits: [flight/README.md](flight/README.md).
 
+## Update this model
+
+There are two kinds of change. Work on a copy of the package folder in both cases.
+
+**Change a dimension.** Open the notebook in nTop and edit the inputs in sections 01 to 06
+([docs/inputs.md](docs/inputs.md) lists each one with its unit and default) or the guide-curve control points in
+section 10. No rebuild is needed. To make the new value the published default, change the same entry in `INPUTS` in
+`model/design.py` and rebuild as below, so that the notebook and its source stay the same.
+
+**Change a shape, add a part or add an input.** The notebook is generated; edit the Python in `model/` and not the
+`.ntop` file. [AGENTS.md](AGENTS.md) section 5 says which file holds what.
+
+1. Check the change quickly: `python tools/build_native.py --stem trial --no-convert` (10 s), then
+   `python tools/quick.py trial 14` and `python tools/sections.py trial.png` for pictures and cuts.
+2. Rebuild the notebook with one command: `python tools/build_native.py` (about 10 min, needs nTop on Windows; the
+   path to `ntopcl.exe` is a constant at the top of the script). It writes `native/notebook/fury.ntop`. Copy that file
+   over `fury-rc-finite-edges.ntop`.
+3. Read `native/notebook/fury_presentation.json`: `computation_unchanged` must be `true` and
+   `variables_used_before_they_are_defined` must be empty.
+4. Re-run the checks: `python tools/pilot.py exterior 12` and again with `tail_type=1` (nTop meshes the outside and
+   Python evaluates the field at every vertex), then `python analysis/duct.py`, `python analysis/mass.py` and
+   `python analysis/vlm.py` if the change can move the duct, the weights or the lifting surfaces.
+5. Update the numbers that the change moves in this README, `docs/inputs.md` and `publication-checks.json` (notebook
+   hash, counts, mesh comparison). Say which results were not rerun.
+6. Raise `version` in `manifest.json` (`1.0.0` to `1.0.1` for a corrected value, `1.1.0` for a new part or input) and
+   run `node scripts/validate-manifests.js` from the repository root.
+
+The full list of commands, run times and the traps met on this model are in [AGENTS.md](AGENTS.md), sections 4 to 9.
+
 ## Files
 
 - [fury-rc-finite-edges.ntop](fury-rc-finite-edges.ntop): the notebook
