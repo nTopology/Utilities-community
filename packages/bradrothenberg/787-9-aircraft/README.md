@@ -95,7 +95,34 @@ ntopcl -v 2 -j examples/separated.json airframe-structure.ntop
 ntopcl -v 2 -j examples/brake-section.json systems/electric-brakes.ntop
 ```
 
-All 37 saved notebooks were reopened and built with nTop Automate 6.5.3, along with these three cases. The embedded meshes and implicit bodies were compared with the source geometry. The two calculation recipes were converted and built separately. The [modeling skill](skills/ntop-aircraft-modeling/SKILL.md) includes field sample points for checking the two exercises. Mesh-list output templates can report null values because nTop Automate does not serialize the meshes into those JSON templates.
+All 37 saved notebooks were reopened and built with nTop Automate 6.5.3, along with these three cases. The same 40 runs were repeated with nTop Automate 6.6.2 and gave no errors or warnings. The embedded meshes and implicit bodies were compared with the source geometry. The two calculation recipes were converted and built separately. The [modeling skill](skills/ntop-aircraft-modeling/SKILL.md) includes field sample points for checking the two exercises. Mesh-list output templates can report null values because nTop Automate does not serialize the meshes into those JSON templates.
+
+## Update this model
+
+Work on a copy of the package folder. Each notebook is independent, so change only the files you need.
+
+**The two field exercises are generated from recipes.** [Aircraft fields](examples/aircraft-fields.json) and [Wing rib](examples/wing-rib.json) are readable JSON. The `inputs` array at the top of each recipe holds the named inputs and their defaults in SI units. In the aircraft recipe, the width, height, edge and radius tables are the number pairs inside **Local half width**, **Body centre height**, **Leading edge**, **Trailing edge**, **Wing centre height** and **Cowl radius**. Edit a value, then rebuild with one command per notebook:
+
+```powershell
+ntopcl convert --ext examples/aircraft-fields.json rebuilt-fields.ntop
+ntopcl convert --ext examples/wing-rib.json rebuilt-rib.ntop
+```
+
+A converted notebook has the same calculation with a plain tree. Copy it over the notebook in `examples` if that is enough. To keep the sections and colors, open the distributed notebook in nTop instead, make the same edit in the block and save.
+
+**The other 35 notebooks hold fixed geometry.** The exterior and structure notebooks embed meshes. The body and system notebooks embed implicit bodies. You can change the inputs (pose fractions, Separation, Clearance, Aft limit) and their defaults in nTop and save. To change a shape, replace the embedded block with your own geometry in nTop, or rebuild that part with native blocks as the two exercises show. Keep the block names, because [model-index.json](model-index.json) and [exterior-groups.json](exterior-groups.json) refer to them.
+
+**After any change**
+
+1. Open the changed notebook in nTop and confirm that it builds with no errors.
+2. Record the new checksum in the notebook's `sha256` entry in `model-index.json`. If you changed an input default, update `defaultSI` in the same entry.
+
+   ```powershell
+   (Get-FileHash examples/aircraft-fields.ntop -Algorithm SHA256).Hash.ToLower()
+   ```
+3. Run `python verify.py`, then `python verify.py --build`. The second command needs nTop Automate.
+4. If item counts, group membership or tables changed, update `parts.csv.gz`, `routes.csv.gz`, `exterior-groups.json` and the tables in this file so that `verify.py` still passes.
+5. Raise `version` in `manifest.json` (`1.0` to `1.1` for changed values, `2.0` for changed geometry). Set `ntopVersion` to the version you saved with. Then run `node scripts/validate-manifests.js` from the repository root.
 
 ## Scope and license
 
