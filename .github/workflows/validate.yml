@@ -5,6 +5,7 @@ on:
     paths:
       - 'packages/**'
       - 'scripts/validate-manifests.js'
+      - 'scripts/check-version-bumps.js'
       - 'packages/_schema/**'
 
 jobs:
@@ -12,8 +13,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # check-version-bumps diffs against the PR base
       - uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Validate every packages/**/manifest.json
         run: node scripts/validate-manifests.js
+      - name: Require a version bump when package files change
+        run: node scripts/check-version-bumps.js "${{ github.event.pull_request.base.sha }}"
