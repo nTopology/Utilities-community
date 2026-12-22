@@ -1,6 +1,6 @@
 name: Sync approved submissions to private repo
 
-# When a PR is merged into Utilities-community that touches packages/**,
+# When a PR is merged (pushed) into Utilities-community that touches packages/**,
 # copy the same package folder(s) into the private nTopology/Utilities repo
 # on a new branch, then open a follow-up PR there for maintainer review.
 #
@@ -9,13 +9,15 @@ name: Sync approved submissions to private repo
 #                         permissions: Contents: read & write, Pull requests: read & write.
 
 on:
-  # pull_request_target (not pull_request) so PRs from forks still get
-  # PRIVATE_REPO_TOKEN - GitHub withholds secrets from plain `pull_request`
-  # runs triggered by a fork. Safe here because the job only runs post-merge
-  # and never executes code from the fork branch itself.
-  pull_request_target:
-    types: [closed]
+  # Trigger on pushes to main (i.e. after a PR is merged) rather than
+  # pull_request_target. GitHub now blocks pull_request_target on public
+  # repositories unless an Actions policy allows it, which made every run fail
+  # with startup_failure. A push to main only ever runs reviewed, merged code,
+  # works for PRs from forks, and has access to PRIVATE_REPO_TOKEN.
+  push:
     branches: [main]
+    paths:
+      - 'packages/**'
 
 permissions:
   contents: read
@@ -23,45 +25,66 @@ permissions:
 
 jobs:
   sync:
-    # Only run on actual merges (closing without merging skips).
-    if: github.event.pull_request.merged == true
     runs-on: ubuntu-latest
 
     steps:
-      - name: List changed files in the merged PR
+      - name: Checkout Utilities-community at the merged commit
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.sha }}
+          path: community
+          lfs: true
+          fetch-depth: 0
+
+      - name: Find the merged PR and list changed files
         id: changes
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+          BEFORE: ${{ github.event.before }}
+          ACTOR: ${{ github.actor }}
         run: |
           set -euo pipefail
           mkdir -p /tmp/sync
-          gh pr view "$PR_NUMBER" --repo "${{ github.repository }}" --json files \
-            --jq '.files[].path' > /tmp/sync/changed.txt
+
+          # Files changed by this push (includes deletions).
+          cd community
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            git diff-tree --no-commit-id --name-only -r --root "$SHA" > /tmp/sync/changed.txt
+          else
+            git diff --name-only "$BEFORE" "$SHA" > /tmp/sync/changed.txt
+          fi
+          cd ..
           echo "Changed files:"; cat /tmp/sync/changed.txt
+
+          # The PR this commit came from (falls back to the commit itself for
+          # a direct push). Values go through step outputs, never into shell text.
+          PR_JSON=$(gh api "repos/${REPO}/commits/${SHA}/pulls" --jq '.[0] // empty' || true)
+          if [ -n "$PR_JSON" ]; then
+            PR_NUMBER=$(jq -r '.number' <<< "$PR_JSON")
+            PR_TITLE=$(jq -r '.title' <<< "$PR_JSON" | head -n1)
+            PR_AUTHOR=$(jq -r '.user.login' <<< "$PR_JSON")
+            PR_URL=$(jq -r '.html_url' <<< "$PR_JSON")
+          else
+            PR_NUMBER="${SHA:0:7}"
+            PR_TITLE=$(git -C community log -1 --format=%s "$SHA" | head -n1)
+            PR_AUTHOR="$ACTOR"
+            PR_URL="https://github.com/${REPO}/commit/${SHA}"
+          fi
+          {
+            echo "pr_number=$PR_NUMBER"
+            echo "pr_title=$PR_TITLE"
+            echo "pr_author=$PR_AUTHOR"
+            echo "pr_url=$PR_URL"
+          } >> "$GITHUB_OUTPUT"
+
           if grep -q '^packages/' /tmp/sync/changed.txt; then
             echo "has_packages=true" >> "$GITHUB_OUTPUT"
           else
             echo "has_packages=false" >> "$GITHUB_OUTPUT"
             echo "No packages/** changes; nothing to sync."
           fi
-
-      - name: Stop if no package changes
-        if: steps.changes.outputs.has_packages != 'true'
-        run: echo "Skipping - no packages/** in this PR." && exit 0
-
-      - name: Checkout Utilities-community at the merged commit
-        if: steps.changes.outputs.has_packages == 'true'
-        uses: actions/checkout@v5
-        with:
-          ref: ${{ github.event.pull_request.merge_commit_sha }}
-          path: community
-          lfs: true
-          # Safe: this job only runs post-merge (see job-level `if` above), so
-          # merge_commit_sha is already part of protected `main`, not
-          # unreviewed fork code. actions/checkout's fork-checkout guard
-          # otherwise blocks any checkout in a pull_request_target workflow.
-          allow-unsafe-pr-checkout: true
 
       - name: Checkout private Utilities with PRIVATE_REPO_TOKEN
         if: steps.changes.outputs.has_packages == 'true'
@@ -76,13 +99,13 @@ jobs:
       - name: Copy package folders from community into private and push branch
         if: steps.changes.outputs.has_packages == 'true'
         env:
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_NUMBER: ${{ steps.changes.outputs.pr_number }}
+          PR_TITLE: ${{ steps.changes.outputs.pr_title }}
           # Original community-side PR author. We commit on the private repo
           # AS this user so they show up in the private repo's GitHub
           # contributor graph - which is what build-data.js reads for the
           # "Contributors" stat shown on community.ntop.com.
-          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_AUTHOR: ${{ steps.changes.outputs.pr_author }}
         run: |
           set -euo pipefail
           # Collect unique top-level package folders from the changed-files list,
@@ -177,10 +200,10 @@ jobs:
         if: steps.changes.outputs.has_packages == 'true'
         env:
           GH_TOKEN: ${{ secrets.PRIVATE_REPO_TOKEN }}
-          PR_NUMBER: ${{ github.event.pull_request.number }}
-          PR_TITLE: ${{ github.event.pull_request.title }}
-          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
-          PR_URL: ${{ github.event.pull_request.html_url }}
+          PR_NUMBER: ${{ steps.changes.outputs.pr_number }}
+          PR_TITLE: ${{ steps.changes.outputs.pr_title }}
+          PR_AUTHOR: ${{ steps.changes.outputs.pr_author }}
+          PR_URL: ${{ steps.changes.outputs.pr_url }}
         run: |
           set -euo pipefail
           BRANCH="sync/community-pr-${PR_NUMBER}"
