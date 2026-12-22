@@ -2,7 +2,7 @@
 
 **Built with AI assistance (Claude Opus 5.5).**
 
-## PARAMETRIC SPACE DATA CENTER CONCEPT SIZING MODEL.
+Parametric space data center concept sizing model.
 
 ![Space Datacenter](cover.png)
 
