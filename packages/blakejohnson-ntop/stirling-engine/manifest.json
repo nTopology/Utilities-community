@@ -1,0 +1,25 @@
+{
+  "id": "stirling-engine",
+  "type": "Notebook",
+  "title": "Stirling Engine",
+  "summary": "A tabletop Stirling engine assembly with a finned displacer cylinder and a separate power cylinder.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Assembly",
+  "complexity": "Advanced",
+  "tags": [
+    "stirling",
+    "engine",
+    "assembly",
+    "mechanism",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "stirling-engine.ntop"
+}

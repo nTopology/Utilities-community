@@ -1,0 +1,24 @@
+{
+  "id": "mirror-field-symmetrically",
+  "type": "Block",
+  "title": "Mirror Field Symmetrically",
+  "summary": "Mirrors an Implicit Body about a plane and produces a symmetrical result.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "5.54+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Geometry",
+  "complexity": "Beginner",
+  "tags": [
+    "custom-block",
+    "mirror",
+    "symmetry",
+    "field",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "packageFile": "mirror-field-symmetrically.ntop"
+}

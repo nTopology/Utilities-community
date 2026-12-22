@@ -1,0 +1,25 @@
+{
+  "id": "acoustic-liner",
+  "type": "Notebook",
+  "title": "Acoustic Liner",
+  "summary": "A perforated acoustic liner panel for an aircraft engine nacelle, built as one printable solid.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Acoustics",
+  "complexity": "Intermediate",
+  "tags": [
+    "acoustics",
+    "nacelle",
+    "schwarz-p",
+    "lattice",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "acoustic-liner.ntop"
+}

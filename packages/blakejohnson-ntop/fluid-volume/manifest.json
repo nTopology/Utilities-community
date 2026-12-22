@@ -1,0 +1,25 @@
+{
+  "id": "fluid-volume",
+  "type": "Block",
+  "title": "Fluid Volume",
+  "summary": "Fluid inside a tank at a given attitude and fill level: the fluid body, its center of gravity, inertia, mass and volume.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Mass Properties",
+  "complexity": "Advanced",
+  "tags": [
+    "custom-block",
+    "fuel",
+    "tank",
+    "fluid",
+    "mass-properties",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "packageFile": "fluid-volume.ntop"
+}

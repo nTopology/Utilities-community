@@ -1,0 +1,16 @@
+{
+  "package": "coil-wound-heat-exchanger",
+  "source": "Coil-Wound Heat Exchanger.ntop",
+  "sourceSha256": "50a37ae85723ddf28a4fa7cfb14d4d4b6738c5401c8d5925b9a5a7deec499883",
+  "published": "coil-wound-heat-exchanger.ntop",
+  "publishedSha256": "50a37ae85723ddf28a4fa7cfb14d4d4b6738c5401c8d5925b9a5a7deec499883",
+  "publishedBytes": 910143,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "automotive-engine",
+  "source": "Automotive Engine.ntop",
+  "sourceSha256": "d14d3aea25d09ce8bfa6af826aa55aed30b4f76611d2f67f22a665b56a2287e4",
+  "published": "automotive-engine.ntop",
+  "publishedSha256": "d14d3aea25d09ce8bfa6af826aa55aed30b4f76611d2f67f22a665b56a2287e4",
+  "publishedBytes": 1896240,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

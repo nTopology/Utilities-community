@@ -1,0 +1,16 @@
+{
+  "package": "single-panel-wing",
+  "source": "Single Panel Wing.ntop",
+  "sourceSha256": "83e1030e7770f577b648c0934c02390cb2b75b03c5cfbd7cf03c58ffb66210da",
+  "published": "single-panel-wing.ntop",
+  "publishedSha256": "83e1030e7770f577b648c0934c02390cb2b75b03c5cfbd7cf03c58ffb66210da",
+  "publishedBytes": 381885,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

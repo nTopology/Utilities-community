@@ -1,0 +1,25 @@
+{
+  "id": "naca4-wing",
+  "type": "Notebook",
+  "title": "NACA4 Wing",
+  "summary": "A straight wing with a NACA 4-digit section, extruded from a single profile.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Aerodynamics",
+  "complexity": "Beginner",
+  "tags": [
+    "naca",
+    "airfoil",
+    "wing",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "naca4-wing.ntop"
+}

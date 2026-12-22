@@ -1,0 +1,16 @@
+{
+  "package": "sounding-rocket",
+  "source": "Sounding Rocket.ntop",
+  "sourceSha256": "6889100983ffcb5e76d300445613f02765307c2fa30548614d4cef23fbcf97ea",
+  "published": "sounding-rocket.ntop",
+  "publishedSha256": "6889100983ffcb5e76d300445613f02765307c2fa30548614d4cef23fbcf97ea",
+  "publishedBytes": 258233,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

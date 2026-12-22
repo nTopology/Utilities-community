@@ -1,0 +1,16 @@
+{
+  "package": "snap-fit-box",
+  "source": "Snap-Fit Box.ntop",
+  "sourceSha256": "2f7c5db04fdf498b10d258b30061d782d6260c37820be454aa7595434a941a9d",
+  "published": "snap-fit-box.ntop",
+  "publishedSha256": "2f7c5db04fdf498b10d258b30061d782d6260c37820be454aa7595434a941a9d",
+  "publishedBytes": 567564,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

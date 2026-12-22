@@ -1,0 +1,16 @@
+{
+  "package": "marine-propeller",
+  "source": "Marine Propeller.ntop",
+  "sourceSha256": "be8daffa2b1a60ffddc4e99c4322da9e98cc1379e57c41e5efff730b2c93feae",
+  "published": "marine-propeller.ntop",
+  "publishedSha256": "9d4cc749610d8f5031cb015a4cd027b66dcb7caf4b94bf48def200c56953516d",
+  "publishedBytes": 610610,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

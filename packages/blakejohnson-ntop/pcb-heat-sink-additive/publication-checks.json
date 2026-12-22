@@ -1,0 +1,18 @@
+{
+  "package": "pcb-heat-sink-additive",
+  "source": "PCB Heat Sink (Additive).ntop",
+  "sourceSha256": "c831583e2bc64f45be3c83878a5ee7d0cbe3e760a1949b52f2ad02981732f5d5",
+  "published": "pcb-heat-sink-additive.ntop",
+  "publishedSha256": "1b78dde7bdde0597e327634636826397fed7904aafdb8631d12141e5b7010818",
+  "publishedBytes": 1097036,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "two mesh blocks set to Manual Run Mode and cached meshes/FE/results dropped in nTop 6.5.3 (220 MB to 1.1 MB)",
+    "board CSV path replaced with the bundled file name",
+    "reload instructions added to notebook description"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

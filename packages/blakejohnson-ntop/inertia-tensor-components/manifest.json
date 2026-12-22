@@ -1,0 +1,24 @@
+{
+  "id": "inertia-tensor-components",
+  "type": "Block",
+  "title": "Inertia Tensor Components from Implicit Body",
+  "summary": "Moments and products of inertia of an implicit body with a density field, computed with Mass Properties.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "5.54+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Mass Properties",
+  "complexity": "Beginner",
+  "tags": [
+    "custom-block",
+    "inertia",
+    "mass-properties",
+    "tensor",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "packageFile": "inertia-tensor-components.ntop"
+}

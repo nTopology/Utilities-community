@@ -1,0 +1,25 @@
+{
+  "id": "rocket-nozzle",
+  "type": "Notebook",
+  "title": "Rocket Nozzle",
+  "summary": "A converging-diverging rocket nozzle built from its flow parameters.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Propulsion",
+  "complexity": "Intermediate",
+  "tags": [
+    "rocket",
+    "nozzle",
+    "rao-bell",
+    "isentropic",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "rocket-nozzle.ntop"
+}

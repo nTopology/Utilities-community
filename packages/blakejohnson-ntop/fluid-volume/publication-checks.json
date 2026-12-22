@@ -1,0 +1,16 @@
+{
+  "package": "fluid-volume",
+  "source": "Fluid Volume.ntop",
+  "sourceSha256": "4b867a8ad97caa4cac8562d66f49a1c034dd292316c4c822c8a939d366f0bf9e",
+  "published": "fluid-volume.ntop",
+  "publishedSha256": "3b8e815b2dd8925abd9dabc11f631e35c39ef8024333c1a3265417e7707651e6",
+  "publishedBytes": 195053,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "notebook description rewritten"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

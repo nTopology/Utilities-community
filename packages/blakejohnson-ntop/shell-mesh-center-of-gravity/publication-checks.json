@@ -1,0 +1,16 @@
+{
+  "package": "shell-mesh-center-of-gravity",
+  "source": "Shell Mesh Center of Gravity.ntop",
+  "sourceSha256": "9c047c24996481020cf0e406923a7cd97b15bafd3a3d35fb9aba57d180c619d4",
+  "published": "shell-mesh-center-of-gravity.ntop",
+  "publishedSha256": "455eae7575d60cb12e9a6c1c964bfef3ef7b8ff514b8a41bedca5b216bc0d7b4",
+  "publishedBytes": 24216,
+  "savedInNtop": "6.3.3",
+  "changes": [
+    "notebook description added"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "hand-launched-suas",
+  "source": "Hand Launched sUAS.ntop",
+  "sourceSha256": "9b0b4af5f03cf4f0ea0765053fb72c5492d8b95d112212d3b23284c48ea8a5bd",
+  "published": "hand-launched-suas.ntop",
+  "publishedSha256": "9b0b4af5f03cf4f0ea0765053fb72c5492d8b95d112212d3b23284c48ea8a5bd",
+  "publishedBytes": 880513,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

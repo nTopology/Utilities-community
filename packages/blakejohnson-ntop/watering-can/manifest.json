@@ -1,0 +1,25 @@
+{
+  "id": "watering-can",
+  "type": "Notebook",
+  "title": "Watering Can",
+  "summary": "A compact indoor watering can built from primitives, with a perforated sprinkler head.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Consumer Products",
+  "complexity": "Beginner",
+  "tags": [
+    "primitives",
+    "consumer",
+    "sprinkler",
+    "beginner",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "watering-can.ntop"
+}

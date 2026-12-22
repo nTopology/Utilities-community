@@ -1,0 +1,25 @@
+{
+  "id": "passenger-car",
+  "type": "Notebook",
+  "title": "Passenger Car",
+  "summary": "A simplified passenger car for wind-tunnel testing, sized and shaped from a few overall dimensions.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Automotive",
+  "complexity": "Intermediate",
+  "tags": [
+    "automotive",
+    "car",
+    "wind-tunnel",
+    "body",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "passenger-car.ntop"
+}

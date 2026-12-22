@@ -1,0 +1,25 @@
+{
+  "id": "wind-turbine-blade",
+  "type": "Notebook",
+  "title": "Wind Turbine Blade",
+  "summary": "A twisted wind-turbine blade following the Betz ideal-rotor chord distribution.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Wind Energy",
+  "complexity": "Intermediate",
+  "tags": [
+    "wind-turbine",
+    "blade",
+    "betz",
+    "naca",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "wind-turbine-blade.ntop"
+}

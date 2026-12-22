@@ -1,0 +1,25 @@
+{
+  "id": "aspheric-lens",
+  "type": "Notebook",
+  "title": "Aspheric Lens",
+  "summary": "A plano-aspheric lens with a conic front surface and a quartic sag correction.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Optics",
+  "complexity": "Beginner",
+  "tags": [
+    "optics",
+    "lens",
+    "asphere",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "aspheric-lens.ntop"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "pump-volute",
+  "source": "Pump Volute.ntop",
+  "sourceSha256": "fde3c475a635a3bb8cee1cb862d022531705258b41f2fd956fc19fcd39171ecb",
+  "published": "pump-volute.ntop",
+  "publishedSha256": "fde3c475a635a3bb8cee1cb862d022531705258b41f2fd956fc19fcd39171ecb",
+  "publishedBytes": 191206,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

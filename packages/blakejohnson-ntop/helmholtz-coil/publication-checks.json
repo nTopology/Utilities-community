@@ -1,0 +1,16 @@
+{
+  "package": "helmholtz-coil",
+  "source": "Helmholtz Coil.ntop",
+  "sourceSha256": "1b5feff045f2da1bc2d4f9f45a9619242a79ac8af9a79083c2e1026ad6d5149c",
+  "published": "helmholtz-coil.ntop",
+  "publishedSha256": "1b5feff045f2da1bc2d4f9f45a9619242a79ac8af9a79083c2e1026ad6d5149c",
+  "publishedBytes": 437507,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

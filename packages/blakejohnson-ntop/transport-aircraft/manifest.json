@@ -1,0 +1,25 @@
+{
+  "id": "transport-aircraft",
+  "type": "Notebook",
+  "title": "Transport Aircraft",
+  "summary": "A wide-body transport aircraft modeled on the NASA Common Research Model, built from fuselage and wing parameters.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Aircraft Design",
+  "complexity": "Advanced",
+  "tags": [
+    "aircraft",
+    "nasa-crm",
+    "fuselage",
+    "wing",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "transport-aircraft.ntop"
+}

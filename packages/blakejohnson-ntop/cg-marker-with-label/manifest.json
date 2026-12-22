@@ -1,0 +1,26 @@
+{
+  "id": "cg-marker-with-label",
+  "type": "Block",
+  "title": "CG Marker with Label",
+  "summary": "Creates a CG Marker with a label next to it.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Mass Properties",
+  "complexity": "Beginner",
+  "tags": [
+    "custom-block",
+    "center-of-gravity",
+    "marker",
+    "label",
+    "visualization",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "cg-marker-with-label.ntop"
+}

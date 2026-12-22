@@ -1,0 +1,25 @@
+{
+  "id": "pump-volute",
+  "type": "Notebook",
+  "title": "Pump Volute",
+  "summary": "A single-scroll pump casing with an axial suction port, a rounded cutwater, and tangential discharge.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Mechanical",
+  "application": "Turbomachinery",
+  "complexity": "Intermediate",
+  "tags": [
+    "pump",
+    "volute",
+    "casing",
+    "fluids",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "pump-volute.ntop"
+}

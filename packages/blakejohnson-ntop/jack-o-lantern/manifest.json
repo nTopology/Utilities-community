@@ -1,0 +1,25 @@
+{
+  "id": "jack-o-lantern",
+  "type": "Notebook",
+  "title": "Jack-O-Lantern",
+  "summary": "A carved jack-o'-lantern charm with a twisted stem and a hole for hanging it.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Consumer Products",
+  "complexity": "Beginner",
+  "tags": [
+    "halloween",
+    "charm",
+    "spline",
+    "fun",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "jack-o-lantern.ntop"
+}

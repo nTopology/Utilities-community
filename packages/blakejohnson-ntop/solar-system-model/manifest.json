@@ -1,0 +1,25 @@
+{
+  "id": "solar-system-model",
+  "type": "Notebook",
+  "title": "Solar System Model",
+  "summary": "The Sun and eight planets with a gravitational field and selectable Sun-planet Lagrange points.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Physics",
+  "complexity": "Intermediate",
+  "tags": [
+    "space",
+    "gravity",
+    "lagrange",
+    "field-math",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "solar-system-model.ntop"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "blisk",
+  "source": "Blisk.ntop",
+  "sourceSha256": "bbced647dc2ec7271c7acae4f4b271f02d47b689b7caf3c2297d1d4165c21abd",
+  "published": "blisk.ntop",
+  "publishedSha256": "bbced647dc2ec7271c7acae4f4b271f02d47b689b7caf3c2297d1d4165c21abd",
+  "publishedBytes": 1379630,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "cg-marker",
+  "source": "CG Marker.ntop",
+  "sourceSha256": "29c4a2b0e95dfd8ef2888d91d05fc4574319574d3b691c06e85d3bc822b930da",
+  "published": "cg-marker.ntop",
+  "publishedSha256": "ef1d448a45c21cace30e14be179ebfc53ac03deed0d43a4ef9c2e764b9adf53d",
+  "publishedBytes": 59065,
+  "savedInNtop": "6.5.3",
+  "changes": [
+    "notebook description added"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "cargo-ship",
+  "type": "Notebook",
+  "title": "Cargo Ship",
+  "summary": "A container ship hull with its superstructure, deck cargo, propeller and rudder.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Marine",
+  "complexity": "Intermediate",
+  "tags": [
+    "marine",
+    "ship",
+    "hull",
+    "parametric",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "cargo-ship.ntop"
+}

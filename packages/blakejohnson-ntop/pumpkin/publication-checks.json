@@ -1,0 +1,16 @@
+{
+  "package": "pumpkin",
+  "source": "Pumpkin.ntop",
+  "sourceSha256": "b7ab9f02d9dec6ed6fa4e260ef9683a5f72c6494a5cabee3beebfd3024908cba",
+  "published": "pumpkin.ntop",
+  "publishedSha256": "b7ab9f02d9dec6ed6fa4e260ef9683a5f72c6494a5cabee3beebfd3024908cba",
+  "publishedBytes": 219202,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

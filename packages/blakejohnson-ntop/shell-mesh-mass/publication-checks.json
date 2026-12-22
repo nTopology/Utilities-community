@@ -1,0 +1,16 @@
+{
+  "package": "shell-mesh-mass",
+  "source": "Shell Mesh Mass.ntop",
+  "sourceSha256": "1b1f52791457bacbc4ef2d4a2d82408518269d04c184495d25fafca91b426b83",
+  "published": "shell-mesh-mass.ntop",
+  "publishedSha256": "daecd2db65705190a78e16df2ac4651c4674dbfcb48268223268082c5d3abab4",
+  "publishedBytes": 19137,
+  "savedInNtop": "6.3.3",
+  "changes": [
+    "notebook description added"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

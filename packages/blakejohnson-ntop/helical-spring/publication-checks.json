@@ -1,0 +1,16 @@
+{
+  "package": "helical-spring",
+  "source": "Helical Spring.ntop",
+  "sourceSha256": "a9e8d5bc01255bd391c9bb8c2cff7ffcfbe0ef582bfeb7818d0663a9044838ac",
+  "published": "helical-spring.ntop",
+  "publishedSha256": "a9e8d5bc01255bd391c9bb8c2cff7ffcfbe0ef582bfeb7818d0663a9044838ac",
+  "publishedBytes": 313685,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

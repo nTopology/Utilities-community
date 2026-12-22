@@ -1,0 +1,25 @@
+{
+  "id": "horn-antenna",
+  "type": "Notebook",
+  "title": "Horn Antenna",
+  "summary": "A pyramidal horn antenna designed from a target gain and frequency.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Electromagnetics",
+  "complexity": "Intermediate",
+  "tags": [
+    "antenna",
+    "rf",
+    "waveguide",
+    "hand-calc",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "horn-antenna.ntop"
+}

@@ -1,0 +1,16 @@
+{
+  "package": "impeller",
+  "source": "Impeller.ntop",
+  "sourceSha256": "a432307597b42836fcfd5e944f5d4e2a8ce1b77bedef9f859e021c383b797772",
+  "published": "impeller.ntop",
+  "publishedSha256": "a432307597b42836fcfd5e944f5d4e2a8ce1b77bedef9f859e021c383b797772",
+  "publishedBytes": 3517265,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

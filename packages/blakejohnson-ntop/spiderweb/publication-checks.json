@@ -1,0 +1,16 @@
+{
+  "package": "spiderweb",
+  "source": "Spiderweb.ntop",
+  "sourceSha256": "8803a5229e8ab1fb2ae4087334dbc264f7d4a9bfbf2bb4ddc2a943c3f8ca9eaf",
+  "published": "spiderweb.ntop",
+  "publishedSha256": "8803a5229e8ab1fb2ae4087334dbc264f7d4a9bfbf2bb4ddc2a943c3f8ca9eaf",
+  "publishedBytes": 136991,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

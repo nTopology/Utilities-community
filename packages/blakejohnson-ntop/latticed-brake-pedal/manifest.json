@@ -1,0 +1,25 @@
+{
+  "id": "latticed-brake-pedal",
+  "type": "Notebook",
+  "title": "Latticed Brake Pedal",
+  "summary": "A brake pedal whose web is a lattice sized by its own stress field.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Additive Manufacturing",
+  "application": "Lightweighting",
+  "complexity": "Advanced",
+  "tags": [
+    "lattice",
+    "fea",
+    "brake-pedal",
+    "automotive",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "latticed-brake-pedal.ntop"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "space-datacenter",
+  "type": "Notebook",
+  "title": "Space Datacenter",
+  "summary": "## PARAMETRIC SPACE DATA CENTER CONCEPT SIZING MODEL.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Concept Sizing",
+  "complexity": "Intermediate",
+  "tags": [
+    "space",
+    "datacenter",
+    "radiator",
+    "sizing",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "space-datacenter.ntop"
+}

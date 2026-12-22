@@ -1,0 +1,25 @@
+{
+  "id": "sounding-rocket",
+  "type": "Notebook",
+  "title": "Sounding Rocket",
+  "summary": "A sounding rocket with a tangent-ogive nose and a swept fin set, with its stability margin from the Barrowman equations.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Rocketry",
+  "complexity": "Intermediate",
+  "tags": [
+    "rocket",
+    "ogive",
+    "fins",
+    "stability",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "sounding-rocket.ntop"
+}

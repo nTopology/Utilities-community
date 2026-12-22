@@ -1,0 +1,16 @@
+{
+  "package": "flange",
+  "source": "Flange.ntop",
+  "sourceSha256": "f68e56a05355b976db95bb2756b150a15d2b0b88ccb9e5f621254112ba3671cc",
+  "published": "flange.ntop",
+  "publishedSha256": "f68e56a05355b976db95bb2756b150a15d2b0b88ccb9e5f621254112ba3671cc",
+  "publishedBytes": 218947,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "spiderweb",
+  "type": "Notebook",
+  "title": "Spiderweb",
+  "summary": "A flat spider web built as a periodic lattice on a cylindrical cell map.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.4+",
+  "license": "MIT",
+  "domain": "Geometry",
+  "application": "Lattices",
+  "complexity": "Beginner",
+  "tags": [
+    "lattice",
+    "cell-map",
+    "fun",
+    "halloween",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.gif",
+  "packageFile": "spiderweb.ntop"
+}

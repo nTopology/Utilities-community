@@ -1,0 +1,25 @@
+{
+  "id": "part-scan-and-rebuild",
+  "type": "Bundle",
+  "title": "Part Scan and Rebuild",
+  "summary": "A legacy bracket assembly, rebuilt from a 3D scan as one printed part.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "AI Tools",
+  "application": "Reverse Engineering",
+  "complexity": "Advanced",
+  "tags": [
+    "scan",
+    "reverse-eng",
+    "consolidation",
+    "notebook-api",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "part-scan-and-rebuild.ntop"
+}

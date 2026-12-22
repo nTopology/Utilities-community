@@ -1,0 +1,16 @@
+{
+  "package": "pipe-elbow",
+  "source": "Pipe Elbow.ntop",
+  "sourceSha256": "ee41ae590e554f9035d8cb04050ff614871b12112c00af8c749d0a09be6525ff",
+  "published": "pipe-elbow.ntop",
+  "publishedSha256": "ee41ae590e554f9035d8cb04050ff614871b12112c00af8c749d0a09be6525ff",
+  "publishedBytes": 182539,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hand-launched-suas",
+  "type": "Notebook",
+  "title": "Hand Launched sUAS",
+  "summary": "A parametric model of a hand-launched sUAS, with internal component layout and ballast calculation.",
+  "author": "blakejohnson-ntop",
+  "org": "nTop",
+  "version": "1.0.0",
+  "ntopVersion": "6.5+",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Aircraft Design",
+  "complexity": "Advanced",
+  "tags": [
+    "uas",
+    "aircraft",
+    "cg",
+    "sizing",
+    "ai-assisted"
+  ],
+  "aiModel": "Claude Opus 5.5",
+  "preview": "geometry",
+  "coverImage": "cover.png",
+  "packageFile": "hand-launched-suas.ntop"
+}

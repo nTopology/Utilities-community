@@ -1,0 +1,16 @@
+{
+  "package": "cyclone-separator",
+  "source": "Cyclone Separator.ntop",
+  "sourceSha256": "a272c98a00ef252d1cf7f15a76ed440153e890d9de99c8baf399b79ab624dd45",
+  "published": "cyclone-separator.ntop",
+  "publishedSha256": "a272c98a00ef252d1cf7f15a76ed440153e890d9de99c8baf399b79ab624dd45",
+  "publishedBytes": 198670,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "none (byte-identical copy)"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "package": "wind-turbine-blade",
+  "source": "Wind Turbine Blade.ntop",
+  "sourceSha256": "8dfc582cdaac76a798bc0591af4ece9f300e971e6b6e81c6d75d045880ee3ffd",
+  "published": "wind-turbine-blade.ntop",
+  "publishedSha256": "583524f8e3c122f88e5cb26b2b04dc372fc12a7d9b7a7661f1460562425f840d",
+  "publishedBytes": 217082,
+  "savedInNtop": "6.4.3",
+  "changes": [
+    "replaced a link to an unauthorized textbook copy with a citation"
+  ],
+  "checks": [
+    "container structure verified",
+    "no local or customer paths, usernames or credentials found"
+  ]
+}
