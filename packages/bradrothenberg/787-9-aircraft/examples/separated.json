@@ -1,0 +1,13 @@
+{
+  "description": "Separate the covers to see the ribs, spars and stringers. Use the original positions for measurements.",
+  "inputs": [
+    {
+      "description": "Try 2 m for an exploded view. Reset to 0 m to measure.",
+      "name": "Separation",
+      "type": "real",
+      "units": "mm",
+      "value": 2000
+    }
+  ],
+  "title": "Airframe structure"
+}

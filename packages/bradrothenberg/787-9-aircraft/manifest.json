@@ -1,0 +1,18 @@
+{
+  "id": "787-9-aircraft",
+  "type": "Bundle",
+  "title": "787-9 aircraft in nTop",
+  "summary": "Move the flight controls, separate the wing structure and section 23 systems. Learn how to build a simplified airframe and a perforated rib with native nTop blocks.",
+  "author": "bradrothenberg",
+  "version": "1.0",
+  "ntopVersion": "6.5.3",
+  "license": "MIT",
+  "domain": "Aerospace",
+  "application": "Geometry",
+  "complexity": "Intermediate",
+  "tags": ["787", "aircraft", "implicit", "assembly", "wing", "fields", "automation", "ai-assisted"],
+  "aiModel": "GPT-6",
+  "preview": "bundle",
+  "coverImage": "cover.png",
+  "packageFile": "787-9-aircraft.ntop"
+}
