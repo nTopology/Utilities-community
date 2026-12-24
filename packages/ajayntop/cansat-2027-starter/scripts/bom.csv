@@ -1,25 +1,38 @@
 part,assembly,grams,source
 Chute disc,container,54.4,vol
-Exit disc,container,33.2,vol
-Shell (printed),container,108.7,vol
-"Bay, ribs and mounts",container,199.3,vol
+Exit disc,container,33.1,vol
+"Shell half, switch side (printed)",container,59.2,vol
+"Shell half, camera side (printed)",container,54.9,vol
+"Shell locating arcs, chute end",container,0.1,vol
+"Shell locating arcs, exit end",container,0.1,vol
+"Bay, ribs and mounts",container,194.4,vol
 Rail,container,14.2,vol
-Lid and hinge,container,20.1,vol
+Lid and hinge,container,22.1,vol
+Lid opening spring,container,0.8,est
 Latch pin,container,0.6,vol
-"Tie rods, nuts, washers",container,38.1,vol
+Latch link wire,container,0.3,est
+Latch released sensor,container,1.0,est
+PocketQube clear sensor,container,1.0,est
+Rail end stops,container,0.4,vol
+"Tie rods, button heads, standoffs",container,37.0,vol
 Container carrier board,container,14.4,vol
 Container ESP32 (XIAO S3),container,3.0,est
 Barometer BMP390,container,1.5,est
 Current sensor INA219,container,2.5,est
 RTC DS3231 with coin cell,container,3.5,est
+Container 5 V boost converter,container,3.0,est
+Container flex antenna,container,1.0,est
+Cell retaining straps,container,1.0,est
 Container cell 18350,container,25.0,cat
 "Container cell holder, leaf contacts",container,8.0,est
 Power rocker switch,container,3.0,est
 Container buzzer,container,2.0,est
 Release camera recorder (RunCam Split 4),container,10.2,cat
 Latch servo SG90,container,9.0,cat
-Backplate,pq,25.3,vol
-Frame (printed),pq,32.9,vol
+Backplate,pq,25.2,vol
+Frame (printed),pq,26.6,vol
+Frame cover (printed),pq,6.9,vol
+Frame screws and inserts (4 x M2),pq,0.0,est
 "GNSS module (M10, 25 mm patch)",pq,14.0,cat
 Cell 18350,pq,25.0,cat
 "Cell holder, leaf contacts",pq,8.0,est
@@ -29,23 +42,47 @@ IMU BNO085,pq,3.0,est
 Barometer BMP390 (PocketQube),pq,1.5,est
 Current sensor INA219 (PocketQube),pq,2.5,est
 Panel release servo (3.7 g),pq,3.7,est
+Panel release line and pin,pq,0.4,est
 Yaw gear motor N20 with encoder,pq,11.0,est
 "Slip ring, 12.5 mm",pq,5.0,est
+Turntable bearing and support,pq,2.0,est
+5 V boost converter (PocketQube),pq,3.0,est
+RTC with coin cell (PocketQube),pq,3.0,est
+Motor driver,pq,1.5,est
+Flex antenna (PocketQube),pq,1.0,est
 Camera turntable gear (printed),pq,2.0,est
 Camera recorder (RunCam Split 4),pq,10.2,cat
 Buzzer,pq,2.0,est
 USB umbilical and RBF switch,pq,4.0,est
+Parachute eye and bolt,pq,2.0,est
 Kill switches (two D2F lever),pq,1.0,cat
-Solar panel boards,pq,20.1,vol
+Solar panel boards,pq,20.4,vol
 Solar cells,pq,16.0,est
-Panel hinges,pq,3.0,est
-Boom carbon tubes,pq,3.2,vol
+Panel hinges,pq,3.6,est
+Panel springs,pq,0.6,est
+Panel stops and open contacts,pq,1.0,est
+Boom carbon tubes,pq,3.3,vol
 Boom hinges and springs,pq,3.0,est
+Boom hinge pins,pq,0.8,est
+Boom latch leaves and open sensor,pq,0.5,est
+Boom release servo and hook,pq,4.2,est
 Magnetometer board,pq,1.5,est
 PocketQube parachute pack,chute,0.0,est
-Container wiring and connectors,container,15,est
+Lid ledges,container,0.3,vol
+Lid stop nibs,container,0.1,est
+Lid stop pins,container,0.2,est
+Canopy extraction anchor and line,chute,0.3,est
+Cell strap (PocketQube),pq,0.3,est
+Solar voltage sense divider,pq,0.2,est
+"Container connectors (JST, 5)",container,0.0,est
+"PocketQube connectors (JST, 6)",pq,0.0,est
+Container harness,container,0.0,est
+PocketQube harness,pq,0.0,est
+Panel hinge wires,pq,0.0,est
+Boom wires,pq,0.0,est
+Container wiring and connectors,container,18,est
 Container small screws and inserts,container,8,est
 "Container parachute, lines, Kevlar",container,25,est
-Wiring and connectors,pq,12,est
+"Wiring and connectors, including both deploy joints",pq,16,est
 Small screws and inserts,pq,6,est
 PocketQube parachute and lines,chute,35,est

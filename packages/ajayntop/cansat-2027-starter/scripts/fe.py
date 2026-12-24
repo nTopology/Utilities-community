@@ -8,7 +8,8 @@ nb = notebook
 M = model
 n, V = M.n, M.val
 G = 30 * 9.81
-PQ_KG, ALL_KG = 0.261, 0.860
+PQ_KG, ALL_KG = 0.287, 0.900
+TOP_N = 100.0   # upper CanSat resting on the lid under boost, assumed
 
 def cylz(x, y, r, z0, z1): return M.fcyl('z', (x, y), r, (z0, z1))
 
@@ -20,7 +21,7 @@ CASES = {
         lo=(-37, -44, 179), hi=(37, 36, 191), E=2000.0, nu=0.38, rho=1.27,
         restraints=[(M.mx(M.fcyl('x', (M.HINGE_Y, M.HINGE_Z), 0.9, (-16, 16)), f'(z-{M.HINGE_Z})'), ('Ux', 'Uy', 'Uz')),
                     (M.mx(M.fcyl('y', (0, M.PIN_Z), 1.6, (29, 43)), f'(z-{M.PIN_Z}+{n(1.1)})'), ('Uz',))],
-        load=M.fbox((-15, 15), (f'({ymid}-{n(15)})', f'({ymid}+{n(15)})'), ('(H-3.05*D)', '(H-2.95*D)')),
+        load=M.mn(*[M.fbox(x, (M.Y(18), M.Y(30)), ('(H-3.05*D)', '(H-2.95*D)')) for x in ((-18, -12), (12, 18))]),   # the two posts
         force=(0.0, 0.0, round(PQ_KG * G, 1))),
     'disc': dict(
         title='Chute disc, cords pulling, held by the four tie-rod washers, 30 g',
@@ -31,6 +32,12 @@ CASES = {
 }
 
 exec(open(os.path.join(HERE, 'dens.py')).read())
+
+# load from outside: the lid rests on the two ledges, the hinge and the latch
+CASES['lid_top'] = dict(CASES['lid'], title='Lid loaded from outside, resting on the ledges', mesh='lid',
+    restraints=CASES['lid']['restraints'] + [(M.mx(f'({n(32)}-abs(x))', M.span('y', 10, f'({M.YI1}-{n(5)})'), M.span('z', f'(H-{n(3.05)})', f'(H-{n(2.95)})')), ('Uz',))],
+    load=M.fbox((-28, 28), (f'({M.YI0}+{n(6)})', f'({M.YI1}-{n(6)})'), (f'(H-{n(0.05)})', f'(H+{n(0.05)})')),
+    force=(0.0, 0.0, -TOP_N))
 
 CASES['lid_fine'] = dict(CASES['lid'], title='Lid, finer mesh check')
 
@@ -71,7 +78,7 @@ def build(name):
     c = CASES[name]; t = time.time(); sec = sid(f'{name}: {c["title"]}')
     N = lambda s: f'{name} {s}'
     mesh = hid('import_fe_mesh<file_path,unit_length_enum>', sec)
-    p = hid('core.var<text>', sec); nb.rename_variable(p, N('mesh path')); nb.set_block_input(N('mesh path'), 'Input', os.path.join(HERE, 'fe', name + '.bdf'))
+    p = hid('core.var<text>', sec); nb.rename_variable(p, N('mesh path')); nb.set_block_input(N('mesh path'), 'Input', os.path.join(HERE, 'fe', c.get('mesh', name) + '.bdf'))
     con(N('mesh path'), mesh, 'Path'); nb.set_block_input(mesh, 'Units', 'mm')
     wrap(N('mesh'), mesh)
 

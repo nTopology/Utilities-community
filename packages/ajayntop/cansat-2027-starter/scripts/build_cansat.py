@@ -9,7 +9,7 @@ ASSEMBLY = {'container': 'Container', 'exit': 'Exit end', 'wrap': 'Shell', 'pq':
 LABEL = {'ply': 'plywood', 'wrap': 'PETG', 'petg': 'PETG printed', 'frame': 'PETG frame', 'fr4': 'FR4 green', 'pcb_blue': 'PCB blue',
          'black': 'black plastic', 'silver': 'steel and aluminium', 'brass': 'brass contacts', 'servo': 'servo case',
          'sleeve': 'cell sleeve', 'white': 'white nylon', 'red': 'red plastic', 'solar': 'solar cells', 'carbon': 'carbon tube',
-         'fabric': 'ripstop'}
+         'fabric': 'ripstop', 'harness': 'wiring'}
 
 def bodies():
     out = {}
