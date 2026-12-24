@@ -1,0 +1,51 @@
+part,assembly,grams,source
+Chute disc,container,54.4,vol
+Exit disc,container,33.2,vol
+Shell (printed),container,108.7,vol
+"Bay, ribs and mounts",container,199.3,vol
+Rail,container,14.2,vol
+Lid and hinge,container,20.1,vol
+Latch pin,container,0.6,vol
+"Tie rods, nuts, washers",container,38.1,vol
+Container carrier board,container,14.4,vol
+Container ESP32 (XIAO S3),container,3.0,est
+Barometer BMP390,container,1.5,est
+Current sensor INA219,container,2.5,est
+RTC DS3231 with coin cell,container,3.5,est
+Container cell 18350,container,25.0,cat
+"Container cell holder, leaf contacts",container,8.0,est
+Power rocker switch,container,3.0,est
+Container buzzer,container,2.0,est
+Release camera recorder (RunCam Split 4),container,10.2,cat
+Latch servo SG90,container,9.0,cat
+Backplate,pq,25.3,vol
+Frame (printed),pq,32.9,vol
+"GNSS module (M10, 25 mm patch)",pq,14.0,cat
+Cell 18350,pq,25.0,cat
+"Cell holder, leaf contacts",pq,8.0,est
+Carrier board,pq,7.3,vol
+ESP32 (XIAO S3),pq,3.0,est
+IMU BNO085,pq,3.0,est
+Barometer BMP390 (PocketQube),pq,1.5,est
+Current sensor INA219 (PocketQube),pq,2.5,est
+Panel release servo (3.7 g),pq,3.7,est
+Yaw gear motor N20 with encoder,pq,11.0,est
+"Slip ring, 12.5 mm",pq,5.0,est
+Camera turntable gear (printed),pq,2.0,est
+Camera recorder (RunCam Split 4),pq,10.2,cat
+Buzzer,pq,2.0,est
+USB umbilical and RBF switch,pq,4.0,est
+Kill switches (two D2F lever),pq,1.0,cat
+Solar panel boards,pq,20.1,vol
+Solar cells,pq,16.0,est
+Panel hinges,pq,3.0,est
+Boom carbon tubes,pq,3.2,vol
+Boom hinges and springs,pq,3.0,est
+Magnetometer board,pq,1.5,est
+PocketQube parachute pack,chute,0.0,est
+Container wiring and connectors,container,15,est
+Container small screws and inserts,container,8,est
+"Container parachute, lines, Kevlar",container,25,est
+Wiring and connectors,pq,12,est
+Small screws and inserts,pq,6,est
+PocketQube parachute and lines,chute,35,est
