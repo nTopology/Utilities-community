@@ -9,6 +9,16 @@ Not affiliated with or endorsed by the CanSat competition.
 
 ![Flight configuration](cover.png)
 
+## New in 0.2.0
+
+- Panel hinges, springs, a release line and stops; a boom release hook, hinge pins and latch leaves.
+- A lid that a spring holds open, with a stop and ledges; the release camera moved clear of it.
+- Wiring harness and connectors, a two-part PocketQube frame, a two-half container shell.
+- Missing hardware added: position switches, converters, clocks, antennas, parachute eye and swivel.
+
+All of this is shapes that fit, checked for clashes in Python. No mechanism has been built or tested: spring torques,
+latch release and parachute opening need hardware.
+
 ## Use
 
 1. Download the folder.
@@ -28,10 +38,12 @@ Only some bodies are shown. On a GPU with 8 GB or less, do not show them all at 
 | `media/` | 47 s flight animation (MP4 and web page), renders and a lid stress plot |
 
 For the static notebook, point its three "mesh path" variables at the files in `fe/` (full path), then run it.
-The stress results are from a simple linear check. They are an illustration, not a verification: run your own analysis.
+The stress results are from a simple linear check of the lid and disc **as they were in 0.1.0**; the stress analysis was
+not rerun after the lid stop and ledges were added. `fe.py` also has a new case for a load on the lid from outside that has
+not been run. They are an illustration, not a verification: run your own analysis.
 
 The web page loads three.js from a CDN, so it needs a connection. Its motion is illustrative, not a simulation, and
-the parachutes are not to scale.
+the parachutes are not to scale. Its meshes were made in Python from the same formulas as the nTop model.
 
 ## Scripts
 

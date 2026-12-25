@@ -4,7 +4,7 @@
   "title": "CanSat 2027 Starter: container and PocketQube",
   "summary": "A learning starting point for CanSat 2027 teams: parametric container and 2P PocketQube layout. Not a finished or PDR-ready design. Not built or tested.",
   "author": "ajayntop",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "ntopVersion": "6.6",
   "license": "MIT",
   "domain": "Aerospace",
